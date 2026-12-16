@@ -68,6 +68,7 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
     <p class="note">① '프롬프트 복사'를 눌러 ChatGPT에 붙여넣고 그림을 만들어 저장 → ② '사진 선택'으로 넣으면 그 회차 Q3·Q4에 바로 나와요. Claude 앱에서는 넣은 사진에 맞춰 모범답안도 새로 써줘요.</p>
     <div id="picList"></div></details>
   <details class="grp" id="histPanel"><summary>내 녹음 기록</summary><div id="histList"><p class="note">아직 저장된 녹음이 없어요.</p></div></details>
+  <div class="grp"><h2>답변 기록 방식</h2><div class="opts" id="modeOpts"></div><p class="note" style="margin-top:6px">점수·피드백은 받아쓴 글자로 계산돼요. "둘 다"가 안 되는 폰이면 "받아쓰기만"을 고르세요.</p></div>
   <div class="grp"><h2>녹음 확인</h2><div class="opts"><button id="micTest">마이크 테스트 (3초 녹음 → 재생)</button></div><p class="note" id="micRes" style="margin-top:8px"></p></div>
   <button class="pri" id="startBtn">시험 시작</button>
   <button id="installBtn" class="hide" style="width:100%;margin-top:8px">데스크톱 앱으로 설치</button>
@@ -455,7 +456,7 @@ p5:["Question 11: Express an opinion","In this part of the test, you will give y
 /* ---------- state ---------- */
 const PARTS=[['all','전체 11문항',[1,11]],['p1','Q1–2',[1,2]],['p2','Q3–4',[3,4]],['p3','Q5–7',[5,7]],['p4','Q8–10',[8,10]],['p5','Q11',[11,11]]];
 const RATES=[['0.85','느리게'],['1','보통'],['1.15','빠르게']];
-let sel={t:0,p:'all',r:'1'};
+let sel={t:0,p:'all',r:'1',m:'both'};
 try{const s=JSON.parse(localStorage.getItem('toss-sel')||'null');if(s)sel={...sel,...s}}catch(e){}
 let answers={},run=null,tts=null,dict=null,ac=null,stream=null,recs={},SRC=window.SpeechRecognition||window.webkitSpeechRecognition,standalone=!(window.claude&&window.claude.use),MOBILE=/Android|iPhone|iPad/i.test(navigator.userAgent),micMsg='';
 
@@ -466,6 +467,7 @@ function opts(el,list,key,lab){
 opts($('#testOpts'),TESTS,'t',x=>x.name);
 opts($('#partOpts'),PARTS,'p',x=>x[1]);
 opts($('#rateOpts'),RATES,'r',x=>x[1]);
+opts($('#modeOpts'),[['both','녹음 + 받아쓰기'],['stt','받아쓰기만 (채점용)'],['rec','녹음만']],'m',x=>x[1]);
 
 /* ---------- audio ---------- */
 function beep(){try{if(!ac)return;const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=1000;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.25,ac.currentTime);g.gain.setValueAtTime(0,ac.currentTime+.45);o.start();o.stop(ac.currentTime+.5)}catch(e){}}
@@ -515,8 +517,8 @@ const stage=$('#stage');
 function dirBox(k,extra=''){return `<div class="dir"><h3>${esc(DIR[k][0])}</h3>${esc(DIR[k][1])}${extra}</div>`}
 function infoBox(i){return `<div class="info"><h4>${esc(i.title)}</h4><div class="meta">${esc(i.meta)}</div><table>${i.rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table></div>`}
 function ansBox(n){
-  return `<div class="ans" id="ansWrap"><div class="ans-row">${dict?'<button id="micBtn" data-on="false">받아쓰기 시작</button>':''}<small>${stream?(MOBILE||!SRC?'자동 녹음 중 — 그냥 말하면 됩니다. 텍스트는 끝난 뒤 적어도 돼요.':'자동 녹음·받아쓰기 중 — 그냥 말하면 됩니다.'):dict?'버튼을 누르고 말하면 텍스트로 기록돼요.':'말하면서 키보드 마이크로 입력해도 돼요.'}</small><b id="recInd" style="color:var(--acc);font-size:14px"></b></div>
-${stream?'':`<div class="micwarn">${esc(micMsg||micReason())}<br><label class="capBtn">휴대폰 녹음 앱으로 녹음<input type="file" accept="audio/*" capture></label><span class="capSt"></span></div>`}<div id="partial"></div><textarea id="ansTa" rows="3" placeholder="Q${n} 답변 기록 (선택)">${esc(answers[n]||'')}</textarea></div>`;
+  return `<div class="ans" id="ansWrap"><div class="ans-row">${dict?'<button id="micBtn" data-on="false">받아쓰기 시작</button>':''}<small>${standalone&&SRC?'그냥 말하면 됩니다. 아래 상태 표시를 확인하세요.':dict?'버튼을 누르고 말하면 텍스트로 기록돼요.':'말하면서 키보드 마이크로 입력해도 돼요.'}</small><b id="recInd" style="color:var(--acc);font-size:14px"></b></div>
+${(stream||sel.m==='stt')?'':`<div class="micwarn">${esc(micMsg||micReason())}<br><label class="capBtn">휴대폰 녹음 앱으로 녹음<input type="file" accept="audio/*" capture></label><span class="capSt"></span></div>`}<div id="partial"></div><textarea id="ansTa" rows="3" placeholder="Q${n} 답변 기록 (선택)">${esc(answers[n]||'')}</textarea></div>`;
 }
 function bindAns(n){
   const ta=$('#ansTa');if(!ta)return;ta.oninput=()=>answers[n]=ta.value;
@@ -557,16 +559,23 @@ async function getMic(){
 const recDiag={};let sess=null;
 function localStart(n){
   let mr=null,rec=null,chunks=[],bytes=0,t0=Date.now(),tick=null;
-  if(!stream)recDiag[n]='마이크가 연결되지 않았어요'+(micMsg?' — '+micMsg:'');
+  const wantRec=sel.m!=='stt',wantSR=sel.m!=='rec';let srState='',words=0;
+  if(!wantRec)recDiag[n]='받아쓰기만 모드라 녹음하지 않았어요';
+  else if(!stream)recDiag[n]='마이크가 연결되지 않았어요'+(micMsg?' — '+micMsg:'');
   else if(!window.MediaRecorder)recDiag[n]='이 브라우저는 녹음을 지원하지 않아요 (Chrome 권장)';
   else{try{if(!stream.getAudioTracks().some(t=>t.readyState==='live'))throw new Error('마이크 신호가 끊겼어요');
     mr=new MediaRecorder(stream);mr.ondataavailable=e=>{if(e.data&&e.data.size){chunks.push(e.data);bytes+=e.data.size}};mr.start(1000)}catch(e){mr=null;recDiag[n]='녹음 시작 실패: '+(e.message||e.name||e)}}
   const ind=$('#recInd');
-  if(ind){if(mr){const up=()=>{const s=Math.floor((Date.now()-t0)/1000);ind.textContent=`● 녹음 중 ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} · ${Math.round(bytes/1024)}KB`};up();tick=setInterval(up,500)}else ind.textContent='✕ 녹음 안 됨: '+(recDiag[n]||'')}
-  if(standalone&&SRC&&!(MOBILE&&mr)){try{rec=new SRC();rec.lang='en-US';rec.continuous=true;rec.interimResults=true;
+  const up=()=>{if(!ind)return;const s=Math.floor((Date.now()-t0)/1000);
+    const a=mr?`● 녹음 ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} · ${Math.round(bytes/1024)}KB`:wantRec?'✕ 녹음 안 됨':'';
+    const b=wantSR?(srState||(rec?'받아쓰기 대기':'✕ 받아쓰기 안 됨')):'';ind.textContent=[a,b].filter(Boolean).join('  |  ')};
+  if(wantSR&&!SRC&&!dict)srState='✕ 받아쓰기 미지원 (Chrome 필요)';
+  if(standalone&&SRC&&wantSR){try{rec=new SRC();rec.onerror=e=>{srState='✕ 받아쓰기 오류: '+(e.error==='audio-capture'?'마이크를 녹음이 쓰는 중 → "받아쓰기만"으로 바꿔 보세요':e.error==='not-allowed'?'권한 거부':e.error==='network'?'인터넷 필요':e.error);up()};rec.lang='en-US';rec.continuous=true;rec.interimResults=true;
     rec.onresult=e=>{let fin='',part='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t;else part+=t}
-      if(fin){answers[n]=((answers[n]||'')+' '+fin).trim();const ta=$('#ansTa');if(ta)ta.value=answers[n]}const p=$('#partial');if(p)p.textContent=part};
-    rec.onend=()=>{if(rec&&!rec.done)try{rec.start()}catch(e){}};rec.start()}catch(e){rec=null}}
+      if(fin){answers[n]=((answers[n]||'')+' '+fin).trim();const ta=$('#ansTa');if(ta)ta.value=answers[n]}const p=$('#partial');if(p)p.textContent=part;
+      words=((answers[n]||'')+' '+part).trim().split(/\s+/).filter(Boolean).length;srState=`✓ 받아쓰기 ${words}단어`;up()};
+    rec.onend=()=>{if(rec&&!rec.done)setTimeout(()=>{try{rec.start()}catch(e){}},150)};rec.start();srState='받아쓰기 켜짐 — 말해 보세요'}catch(e){rec=null;srState='✕ 받아쓰기 시작 실패'}}
+  up();tick=setInterval(up,500);
   return{stop:()=>new Promise(res=>{
     if(rec){rec.done=true;try{rec.stop()}catch(e){}}clearInterval(tick);const ind=$('#recInd');if(ind)ind.textContent='';
     if(mr&&mr.state!=='inactive'){mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||'audio/webm'});
