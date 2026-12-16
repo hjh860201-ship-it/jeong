@@ -50,7 +50,7 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
 </style>
 <section id="home">
   <h1>토익스피킹 모의고사</h1>
-  <p class="note" style="margin:0 0 6px">버전 12/16-2 · 답변 기록 방식 추가</p><p class="lead">실제 시험처럼 디렉션 음성, 삐 소리, 준비·답변 타이머로 11문항을 진행합니다. 끝나면 모범답안과 Claude 피드백을 볼 수 있어요.</p>
+  <p class="note" style="margin:0 0 6px">버전 12/16-3 · 녹음 → 글자 AI 변환 추가</p><p class="lead">실제 시험처럼 디렉션 음성, 삐 소리, 준비·답변 타이머로 11문항을 진행합니다. 끝나면 모범답안과 Claude 피드백을 볼 수 있어요.</p>
   <div class="preview">
     <div class="pv-top"><span>TOEIC Speaking</span><span>11 Questions · 약 20분</span></div>
     <div class="pv-body">
@@ -153,10 +153,10 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
   <p style="color:var(--sub);margin:0">내 답변을 확인·수정하고, 모범답안을 듣거나 Claude 피드백을 받아보세요.</p>
   <div class="rv-actions">
     <button class="pri" id="allFbBtn">전체 피드백 + 예상 레벨</button>
-    <button id="copyBtn">피드백 요청문 복사</button><button id="retryBtn">같은 회차 다시</button>
+    <button id="asrBtn" class="hide">녹음 → 글자로 변환 (AI)</button><button id="copyBtn">피드백 요청문 복사</button><button id="retryBtn">같은 회차 다시</button>
     <button id="homeBtn">처음으로</button>
   </div>
-  <p class="note hide" id="copyNote" style="margin:-12px 0 20px">복사했어요. Claude 채팅에 붙여넣으면 전체 피드백을 받을 수 있어요.</p><div class="score hide" id="score"><div class="sc-l">예상 점수</div><div class="sc-num" id="scNum"></div><div class="sc-sub" id="scSub"></div></div>
+  <p class="note hide" id="asrNote" style="margin:-12px 0 16px"></p><p class="note hide" id="copyNote" style="margin:-12px 0 20px">복사했어요. Claude 채팅에 붙여넣으면 전체 피드백을 받을 수 있어요.</p><div class="score hide" id="score"><div class="sc-l">예상 점수</div><div class="sc-num" id="scNum"></div><div class="sc-sub" id="scSub"></div></div>
   <div class="overall hide" id="overall"><h2>전체 피드백</h2><div class="fb" id="overallFb"></div></div>
   <div id="items"></div>
 </section>
@@ -556,7 +556,7 @@ async function getMic(){
   try{if(!navigator.mediaDevices)throw {name:'SecurityError'};stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});micMsg='';return true}
   catch(e){stream=null;micMsg=micReason(e);return false}
 }
-const recDiag={};let sess=null;
+const recDiag={},recBlobs={};let sess=null;
 function localStart(n){
   let mr=null,rec=null,chunks=[],bytes=0,t0=Date.now(),tick=null;
   const wantRec=sel.m!=='stt',wantSR=sel.m!=='rec';let srState='',words=0;
@@ -580,7 +580,7 @@ function localStart(n){
     if(rec){rec.done=true;try{rec.stop()}catch(e){}}clearInterval(tick);const ind=$('#recInd');if(ind)ind.textContent='';
     if(mr&&mr.state!=='inactive'){mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||'audio/webm'});
         if(!b.size)recDiag[n]='녹음 데이터가 비어 있어요 (0바이트) — 다른 앱이 마이크를 쓰고 있지 않은지 확인하세요';
-        else{recs[n]=URL.createObjectURL(b);delete recDiag[n];saveRec(n,b)}
+        else{recs[n]=URL.createObjectURL(b);recBlobs[n]=b;delete recDiag[n];saveRec(n,b)}
         setTimeout(res,rec?500:0)};mr.stop()}else setTimeout(res,rec?500:0);
   })};
 }
@@ -633,7 +633,7 @@ function qn(t){$('#qn').textContent=t}
 async function startExam(){
   try{player.src=SILENT;player.play().catch(()=>{})}catch(e){}
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
-  answers={};recs={};for(const k in recDiag)delete recDiag[k];run={dead:false};
+  answers={};recs={};for(const k in recDiag)delete recDiag[k];for(const k in recBlobs)delete recBlobs[k];run={dead:false};
   sess={id:Date.now(),t:sel.t,p:sel.p,ns:[]};
   await getMic();
   $('#home').classList.add('hide');$('#review').classList.add('hide');$('#exam').classList.remove('hide');scrollTo(0,0);
@@ -673,6 +673,9 @@ function showReview(range){
   });
   if(!sampleFn)$('#allFbBtn').classList.add('hide');
   $('#copyBtn').classList.toggle('pri',!sampleFn);
+  const hasRec=ns.some(n=>recBlobs[n]),empty=ns.some(n=>recBlobs[n]&&!(answers[n]||'').trim());
+  $('#asrBtn').classList.toggle('hide',!(standalone&&hasRec));$('#asrBtn').classList.toggle('pri',standalone&&empty);
+  if(standalone&&empty){$('#asrNote').classList.remove('hide');$('#asrNote').textContent='받아쓴 글자가 없는 문항이 있어요. "녹음 → 글자로 변환"을 누르면 녹음을 AI가 글자로 바꿔서 점수를 낼 수 있어요. (처음 한 번 약 80MB 다운로드 · 와이파이 권장)'}else $('#asrNote').classList.add('hide');
   showScore(ns);
 }
 $('#retryBtn').onclick=startExam;
@@ -764,6 +767,26 @@ $('#picList').addEventListener('change',async e=>{const f=e.target.files&&e.targ
 });
 (async()=>{for(let i=0;i<TESTS.length;i++)for(const n of [3,4]){const k='t'+i+'_q'+n;try{const b=await idb.get(k);if(b)CUSTOM[k]=URL.createObjectURL(b);const m=await idb.get(k+'_m');if(m)MODEL_OVR[k]=m}catch(x){}}renderPics()})();
 renderPics();
+
+/* ---------- Whisper transcription (standalone) ---------- */
+let asrP=null;
+function getASR(st){return asrP||(asrP=(async()=>{
+  const T=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2');T.env.allowLocalModels=false;
+  const seen={};return T.pipeline('automatic-speech-recognition','Xenova/whisper-base.en',{dtype:'q8',device:'wasm',
+    progress_callback:p=>{if(p.status==='progress'&&p.total){seen[p.file]=[p.loaded,p.total];let a=0,b=0;for(const k in seen){a+=seen[k][0];b+=seen[k][1]}st(`AI 모델 받는 중… ${Math.round(a/1048576)}MB / ${Math.round(b/1048576)}MB`)}}})
+})().catch(e=>{asrP=null;throw e}))}
+async function toPCM(blob){const C=window.AudioContext||window.webkitAudioContext;const ctx=new C({sampleRate:16000});try{const buf=await ctx.decodeAudioData(await blob.arrayBuffer());return buf.getChannelData(0)}finally{try{ctx.close()}catch(e){}}}
+$('#asrBtn').onclick=async()=>{const btn=$('#asrBtn'),note=$('#asrNote');note.classList.remove('hide');btn.disabled=true;
+  const ns=[];for(let n=lastRange[0];n<=lastRange[1];n++)if(recBlobs[n])ns.push(n);
+  try{note.textContent='AI 준비 중…';const asr=await getASR(t=>note.textContent=t);
+    let i=0;for(const n of ns){i++;note.textContent=`글자로 바꾸는 중… Q${n} (${i}/${ns.length})`;
+      const out=await asr(await toPCM(recBlobs[n]),{chunk_length_s:30,stride_length_s:5});
+      const txt=(out&&out.text||'').replace(/\[.*?\]|\(.*?\)/g,'').trim();
+      if(txt){answers[n]=txt;const ta=document.querySelector(`.item[data-n="${n}"] .ra`);if(ta)ta.value=txt}}
+    note.textContent=`완료: ${ns.length}문항을 글자로 바꿨어요. 틀린 단어는 직접 고쳐도 돼요. 이제 "피드백 요청문 복사"를 누르세요.`;
+    const all=[];for(let n=lastRange[0];n<=lastRange[1];n++)all.push(n);showScore(all);$('#copyBtn').classList.add('pri');btn.classList.remove('pri');
+  }catch(e){note.textContent='변환 실패: '+(e&&e.message||e)+' — 인터넷 연결을 확인하고 다시 눌러 주세요.'}
+  btn.disabled=false};
 
 /* ---------- recording history ---------- */
 async function saveRec(n,b){if(!sess)return;try{await idb.set('rec_'+sess.id+'_'+n,b);if(!sess.ns.includes(n))sess.ns.push(n);
