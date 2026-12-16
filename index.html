@@ -34,6 +34,9 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
 .opts{display:flex;flex-wrap:wrap;gap:8px}
 .opts button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
 #startBtn{width:100%;min-height:56px;font-size:18px;margin-top:8px}
+#histPanel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+#histPanel summary{font-weight:700;cursor:pointer;min-height:32px}
+.hs{border-top:1px solid var(--line);padding:10px 0}.hs b{font-size:14px}.hs audio{width:100%;margin-top:4px}.hs small{color:var(--sub)}
 #picPanel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 #picPanel summary{font-weight:700;cursor:pointer;min-height:32px}
 .pr-row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
@@ -64,6 +67,7 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
   <details class="grp" id="picPanel"><summary>Part 2 사진 보기·바꾸기</summary>
     <p class="note">① '프롬프트 복사'를 눌러 ChatGPT에 붙여넣고 그림을 만들어 저장 → ② '사진 선택'으로 넣으면 그 회차 Q3·Q4에 바로 나와요. Claude 앱에서는 넣은 사진에 맞춰 모범답안도 새로 써줘요.</p>
     <div id="picList"></div></details>
+  <details class="grp" id="histPanel"><summary>내 녹음 기록</summary><div id="histList"><p class="note">아직 저장된 녹음이 없어요.</p></div></details>
   <div class="grp"><h2>녹음 확인</h2><div class="opts"><button id="micTest">마이크 테스트 (3초 녹음 → 재생)</button></div><p class="note" id="micRes" style="margin-top:8px"></p></div>
   <button class="pri" id="startBtn">시험 시작</button>
   <button id="installBtn" class="hide" style="width:100%;margin-top:8px">데스크톱 앱으로 설치</button>
@@ -136,6 +140,8 @@ textarea{font:16px/1.5 Roboto,"Noto Sans KR",sans-serif;width:100%;border:1px so
 .item .pr{font-size:14px;color:var(--sub);margin:0 0 10px}
 .item label{font-size:13px;font-weight:700;display:block;margin:10px 0 4px}
 .model{background:light-dark(#f1f6ef,#17271d);border-radius:8px;padding:10px 12px;font-size:15px}
+.nodiag{font-size:14px;color:var(--acc);background:light-dark(#fdecea,#3a1d1b);border-radius:8px;padding:8px 10px}
+.dl{display:inline-block;margin-top:6px;font-size:14px;color:var(--navy2)}
 .item .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .item .btns button{min-height:38px;font-size:14px}
 .item .fb{margin-top:10px;background:light-dark(#f3f6fb,#1d2840);border-radius:8px;padding:10px 12px}
@@ -548,17 +554,25 @@ async function getMic(){
   try{if(!navigator.mediaDevices)throw {name:'SecurityError'};stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});micMsg='';return true}
   catch(e){stream=null;micMsg=micReason(e);return false}
 }
+const recDiag={};let sess=null;
 function localStart(n){
-  let mr=null,rec=null,chunks=[];
-  if(stream&&window.MediaRecorder){try{mr=new MediaRecorder(stream);mr.ondataavailable=e=>chunks.push(e.data);mr.start()}catch(e){mr=null}}
-  const ind=$('#recInd');if(ind){ind.textContent=mr?'● 녹음 중':'';}
+  let mr=null,rec=null,chunks=[],bytes=0,t0=Date.now(),tick=null;
+  if(!stream)recDiag[n]='마이크가 연결되지 않았어요'+(micMsg?' — '+micMsg:'');
+  else if(!window.MediaRecorder)recDiag[n]='이 브라우저는 녹음을 지원하지 않아요 (Chrome 권장)';
+  else{try{if(!stream.getAudioTracks().some(t=>t.readyState==='live'))throw new Error('마이크 신호가 끊겼어요');
+    mr=new MediaRecorder(stream);mr.ondataavailable=e=>{if(e.data&&e.data.size){chunks.push(e.data);bytes+=e.data.size}};mr.start(1000)}catch(e){mr=null;recDiag[n]='녹음 시작 실패: '+(e.message||e.name||e)}}
+  const ind=$('#recInd');
+  if(ind){if(mr){const up=()=>{const s=Math.floor((Date.now()-t0)/1000);ind.textContent=`● 녹음 중 ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} · ${Math.round(bytes/1024)}KB`};up();tick=setInterval(up,500)}else ind.textContent='✕ 녹음 안 됨: '+(recDiag[n]||'')}
   if(standalone&&SRC&&!(MOBILE&&mr)){try{rec=new SRC();rec.lang='en-US';rec.continuous=true;rec.interimResults=true;
     rec.onresult=e=>{let fin='',part='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t;else part+=t}
       if(fin){answers[n]=((answers[n]||'')+' '+fin).trim();const ta=$('#ansTa');if(ta)ta.value=answers[n]}const p=$('#partial');if(p)p.textContent=part};
     rec.onend=()=>{if(rec&&!rec.done)try{rec.start()}catch(e){}};rec.start()}catch(e){rec=null}}
   return{stop:()=>new Promise(res=>{
-    if(rec){rec.done=true;try{rec.stop()}catch(e){}}const ind=$('#recInd');if(ind)ind.textContent='';
-    if(mr&&mr.state!=='inactive'){mr.onstop=()=>{recs[n]=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));setTimeout(res,rec?500:0)};mr.stop()}else setTimeout(res,rec?500:0);
+    if(rec){rec.done=true;try{rec.stop()}catch(e){}}clearInterval(tick);const ind=$('#recInd');if(ind)ind.textContent='';
+    if(mr&&mr.state!=='inactive'){mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||'audio/webm'});
+        if(!b.size)recDiag[n]='녹음 데이터가 비어 있어요 (0바이트) — 다른 앱이 마이크를 쓰고 있지 않은지 확인하세요';
+        else{recs[n]=URL.createObjectURL(b);delete recDiag[n];saveRec(n,b)}
+        setTimeout(res,rec?500:0)};mr.stop()}else setTimeout(res,rec?500:0);
   })};
 }
 async function prep(sec){setTimer('PREPARATION TIME',sec,sec);await clip('cue_prep');if(run.dead)return;beep();await wait(300);await countdown('PREPARATION TIME',sec)}
@@ -610,7 +624,8 @@ function qn(t){$('#qn').textContent=t}
 async function startExam(){
   try{player.src=SILENT;player.play().catch(()=>{})}catch(e){}
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
-  answers={};recs={};run={dead:false};
+  answers={};recs={};for(const k in recDiag)delete recDiag[k];run={dead:false};
+  sess={id:Date.now(),t:sel.t,p:sel.p,ns:[]};
   await getMic();
   $('#home').classList.add('hide');$('#review').classList.add('hide');$('#exam').classList.remove('hide');scrollTo(0,0);
   const T=TESTS[sel.t],[a,b]=PARTS.find(p=>p[0]===sel.p)[2];
@@ -618,7 +633,9 @@ async function startExam(){
   for(const x of seq){if(run.dead)break;await x[2](T)}
   if(!run.dead)showReview([a,b]);
 }
-function quit(){if(!run)return;run.dead=true;run.cancelSpeak&&run.cancelSpeak();stopDict();$('#exam').classList.add('hide');$('#home').classList.remove('hide')}
+function quit(){if(!run)return;run.dead=true;run.cancelSpeak&&run.cancelSpeak();stopDict();
+  setTimeout(()=>{const ns=Object.keys(recs).concat(Object.keys(answers).filter(k=>(answers[k]||'').trim())).map(Number);
+    if(ns.length){const [a,b]=PARTS.find(p=>p[0]===sel.p)[2];showReview([a,Math.max(...ns)])}else{$('#exam').classList.add('hide');$('#home').classList.remove('hide');renderHist()}},700)}
 
 $('#startBtn').onclick=startExam;
 $('#micTest').onclick=async()=>{const r=$('#micRes');r.textContent='마이크 켜는 중…';
@@ -638,7 +655,7 @@ function showReview(range){
   lastRange=range;const T=TESTS[sel.t];
   $('#exam').classList.add('hide');$('#review').classList.remove('hide');$('#overall').classList.add('hide');scrollTo(0,0);
   const ns=[];for(let n=range[0];n<=range[1];n++)ns.push(n);
-  $('#items').innerHTML=ns.map(n=>`<div class="item" data-n="${n}"><h3>Q${n} · ${LABEL(n)}</h3><p class="pr">${esc(promptOf(T,n))}</p><label>내 답변</label><textarea rows="3" class="ra" placeholder="말한 내용을 적으면 피드백을 받을 수 있어요.">${esc(answers[n]||'')}</textarea>${recs[n]?`<label>내 녹음</label><audio controls src="${recs[n]}" style="width:100%"></audio>`:''}<label>모범답안</label><div class="model">${esc(modelOf(n))}</div><div class="btns"><button class="listen">모범답안 듣기</button><button class="getfb">이 문항 피드백</button></div><div class="fb"></div></div>`).join('');
+  $('#items').innerHTML=ns.map(n=>`<div class="item" data-n="${n}"><h3>Q${n} · ${LABEL(n)}</h3><p class="pr">${esc(promptOf(T,n))}</p><label>내 답변</label><textarea rows="3" class="ra" placeholder="말한 내용을 적으면 피드백을 받을 수 있어요.">${esc(answers[n]||'')}</textarea><label>내 녹음</label>${recs[n]?`<audio controls src="${recs[n]}" style="width:100%"></audio>${standalone?`<a class="dl" href="${recs[n]}" download="${esc(T.name)}_Q${n}.webm">녹음 파일 저장</a>`:''}`:`<div class="nodiag">${esc(recDiag[n]||'이 문항은 녹음되지 않았어요')}</div>`}<label>모범답안</label><div class="model">${esc(modelOf(n))}</div><div class="btns"><button class="listen">모범답안 듣기</button><button class="getfb">이 문항 피드백</button></div><div class="fb"></div></div>`).join('');
   $('#items').querySelectorAll('.item').forEach(it=>{
     const n=+it.dataset.n;
     it.querySelector('.ra').oninput=e=>answers[n]=e.target.value;
@@ -650,7 +667,7 @@ function showReview(range){
   showScore(ns);
 }
 $('#retryBtn').onclick=startExam;
-$('#homeBtn').onclick=()=>{$('#review').classList.add('hide');$('#home').classList.remove('hide');scrollTo(0,0)};
+$('#homeBtn').onclick=()=>{$('#review').classList.add('hide');$('#home').classList.remove('hide');scrollTo(0,0);renderHist()};
 $('#allFbBtn').onclick=()=>{const ns=[];for(let n=lastRange[0];n<=lastRange[1];n++)ns.push(n);runOverall(ns)};
 function runOverall(ns){$('#overall').classList.remove('hide');return feedback(ns,$('#overallFb'),$('#allFbBtn'),true).then(()=>{
   const t=$('#overallFb').textContent,m=t.match(/(\d{2,3})\s*점/),l=t.match(/Level\s*(\d)/i);
@@ -738,6 +755,21 @@ $('#picList').addEventListener('change',async e=>{const f=e.target.files&&e.targ
 });
 (async()=>{for(let i=0;i<TESTS.length;i++)for(const n of [3,4]){const k='t'+i+'_q'+n;try{const b=await idb.get(k);if(b)CUSTOM[k]=URL.createObjectURL(b);const m=await idb.get(k+'_m');if(m)MODEL_OVR[k]=m}catch(x){}}renderPics()})();
 renderPics();
+
+/* ---------- recording history ---------- */
+async function saveRec(n,b){if(!sess)return;try{await idb.set('rec_'+sess.id+'_'+n,b);if(!sess.ns.includes(n))sess.ns.push(n);
+  const list=(await idb.get('sessions'))||[];const i=list.findIndex(x=>x.id===sess.id);if(i>=0)list[i]=sess;else list.unshift(sess);
+  for(const old of list.splice(15))for(const q of old.ns)idb.del('rec_'+old.id+'_'+q).catch(()=>{});
+  await idb.set('sessions',list)}catch(e){}}
+async function renderHist(){let list=[];try{list=(await idb.get('sessions'))||[]}catch(e){}
+  const el=$('#histList');if(!list.length){el.innerHTML='<p class="note">아직 저장된 녹음이 없어요. 시험을 보면 문항별 녹음이 여기에 자동 저장돼요.</p>';return}
+  el.innerHTML=list.map(x=>{const d=new Date(x.id);return `<div class="hs" data-id="${x.id}"><b>${esc(TESTS[x.t]?TESTS[x.t].name:'')} · ${d.getMonth()+1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}</b> <small>${x.ns.length}문항</small><div class="hq"><button class="hopen" style="min-height:36px;font-size:13px;margin-top:6px">듣기</button></div></div>`}).join('');
+}
+$('#histList').addEventListener('click',async e=>{const b=e.target.closest('.hopen');if(!b)return;const box=b.closest('.hs'),id=+box.dataset.id;
+  const list=(await idb.get('sessions'))||[],x=list.find(y=>y.id===id);if(!x)return;
+  const parts=[];for(const n of x.ns.slice().sort((a,b)=>a-b)){const bl=await idb.get('rec_'+id+'_'+n);if(bl){const u=URL.createObjectURL(bl);parts.push(`<div style="margin-top:8px"><small>Q${n}</small><audio controls src="${u}"></audio>${standalone?`<a class="dl" href="${u}" download="Q${n}.webm">파일 저장</a>`:''}</div>`)}}
+  box.querySelector('.hq').innerHTML=parts.join('')||'<small>녹음 파일을 찾지 못했어요.</small>'});
+renderHist();
 
 /* ---------- capabilities ---------- */
 if(window.claude&&claude.use){
