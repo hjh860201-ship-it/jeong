@@ -63,12 +63,22 @@ export class Whisper{
       while(c[1]-c[0]>max){let z=c[0]+max*.9;ch.push([c[0],z]);c=[z,c[1]]}}
     ch.push(c);return ch;
   }
+  async halves(x,a,b,t,d=0){
+    const n=w=>w.split(/\s+/).filter(Boolean).length,{seg}=vad(x.subarray(Math.floor(a*SR),Math.ceil(b*SR))),v=seg.reduce((q,z)=>q+z[1]-z[0],0);
+    if(b-a<5||seg.length<2||v<3.5||(/[.?!]["')]?$/.test(t)&&n(t)/v>=1.5))return null;
+    let m=0,mg=-1;for(let i=1;i<seg.length;i++){const g=seg[i][0]-seg[i-1][1],c=(seg[i][0]+seg[i-1][1])/2,w=g*(1-Math.abs(c/(b-a)-.5)*1.3);if(w>mg&&c>1.5&&b-a-c>1.2){mg=w;m=c}}
+    if(mg<=0)return null;const P=[[a,a+m],[a+m,b]],o=[];let lr=null;
+    for(const[p,q]of P){let r=await this.chunk(x.subarray(Math.max(0,Math.floor((p-.1)*SR)),Math.min(x.length,Math.ceil((q+.15)*SR))),[]),y=this.text(r.ids).trim();if(echo(y))y=dedupe(y);if(d<1){const z=await this.halves(x,p,q,y,d+1);if(z){y=z.t;r=z.r}}if(y&&!/^[\W_]*$/.test(y))o.push(y);lr=r}
+    const j=o.join(' ');return n(j)>n(t)*1.12+1?{t:j,r:lr}:null;
+  }
   async transcribe(pcm,opt={}){
     let pk=0;for(let i=0;i<pcm.length;i++){const v=Math.abs(pcm[i]);if(v>pk)pk=v}const g=pk>0?Math.min(.9/pk,30):1,x=new Float32Array(pcm.length);for(let i=0;i<x.length;i++)x[i]=pcm[i]*g;
     const res=[],ch=this.plan(x,opt.cut,opt.max);let prev=[];
     for(const[a,b]of ch){const s=Math.max(0,Math.floor((a-.2)*SR)),e=Math.min(x.length,Math.ceil((b+.25)*SR));
       let r=await this.chunk(x.subarray(s,e),prev),t=this.text(r.ids).trim();
       if(echo(t)){r=await this.chunk(x.subarray(s,e),[],5,30);t=this.text(r.ids).trim();if(echo(t))t=dedupe(t)}
+      // the decoder sometimes stops in the middle ("... starts at 11.30 a m"): if it looks unfinished, hear the two halves separately
+      const fix=await this.halves(x,a,b,t);if(fix){t=fix.t;r=fix.r}
       if(t&&!(b-a<1.2&&r.lp<-1.1)&&!/^[\W_]*$/.test(t)){res.push({a:+a.toFixed(2),b:+b.toFixed(2),t,lp:+r.lp.toFixed(2)});prev=prev.concat(r.ids)}
       opt.onchunk&&opt.onchunk(res)}
     return res;
