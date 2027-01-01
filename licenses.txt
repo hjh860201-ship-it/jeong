@@ -26,13 +26,13 @@ Voices were generated with Kokoro-82M (Apache License 2.0, https://huggingface.c
 
 ----
 
-Font: IBM Plex Sans KR (subset)
-
-Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+Font: Wanted Sans (subset)
+Copyright 2024 The Wanted Sans Project Authors (https://github.com/wanteddev/wanted-sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -120,3 +120,156 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Photos
+======
+Pexels License (https://www.pexels.com/license/) and Unsplash License (https://unsplash.com/license). Cropped and resized for this app.
+
+Mock test 1 Q3: Christina Morillo / Pexels, https://www.pexels.com/photo/1181622/
+Mock test 1 Q4: Who's Denilo / Unsplash, https://unsplash.com/photos/ZXSDMEGipNY
+Mock test 2 Q3: Gustavo Fring / Pexels, https://www.pexels.com/photo/4173325/
+Mock test 2 Q4: Jack Finnigan / Unsplash, https://unsplash.com/photos/aEkk0KxvPpg
+Mock test 3 Q3: cottonbro studio / Pexels, https://www.pexels.com/photo/4787601/
+Mock test 3 Q4: Jos Zwaan / Unsplash, https://unsplash.com/photos/sne058DdMVk
+Mock test 4 Q3: Pixabay / Pexels, https://www.pexels.com/photo/256455/
+Mock test 4 Q4: Jo Kassis / Pexels, https://www.pexels.com/photo/4633292/
+Mock test 5 Q3: Gustavo Fring / Pexels, https://www.pexels.com/photo/6870331/
+Mock test 5 Q4: Briana Tozour / Unsplash, https://unsplash.com/photos/V_Nkf1E-vYA
+Mock test 6 Q3: Becca Tapert / Unsplash, https://unsplash.com/photos/kYh-O1Jk7EE
+Mock test 6 Q4: Max Adulyanukosol / Unsplash, https://unsplash.com/photos/1ClRB3EbqVo
+Mock test 7 Q3: Gustavo Fring / Pexels, https://www.pexels.com/photo/5163419/
+Mock test 7 Q4: Quang Nguyen Vinh / Pexels, https://www.pexels.com/photo/2159065/
+Mock test 8 Q3: cottonbro studio / Pexels, https://www.pexels.com/photo/7578803/
+Mock test 8 Q4: Wildlittlethings Photo / Pexels, https://www.pexels.com/photo/745045/
+Mock test 9 Q3: Tima Miroshnichenko / Pexels, https://www.pexels.com/photo/6872580/
+Mock test 9 Q4: Kampus Production / Pexels, https://www.pexels.com/photo/5940844/
+Mock test 10 Q3: Ketut Subiyanto / Pexels, https://www.pexels.com/photo/4559748/
+Mock test 10 Q4: Randy Fath / Unsplash
+Mock test 11 Q3: Kindel Media / Pexels, https://www.pexels.com/photo/9875416/
+Mock test 11 Q4: Priscilla Du Preez / Unsplash, https://unsplash.com/photos/W3SEyZODn8U
+Mock test 12 Q3: cottonbro studio / Pexels, https://www.pexels.com/photo/4101143/
+Mock test 12 Q4: Julia Matuzova / Unsplash, https://unsplash.com/photos/B03h35I65qw
+Mock test 13 Q3: RDNE Stock project / Pexels, https://www.pexels.com/photo/7464393/
+Mock test 13 Q4: Jason Goodman / Unsplash, https://unsplash.com/photos/bzqU01v-G54
+Mock test 14 Q3: Tima Miroshnichenko / Pexels, https://www.pexels.com/photo/6508537/
+Mock test 14 Q4: Thgusstavo Santana / Pexels, https://www.pexels.com/photo/1813272/
+Mock test 15 Q3: Gustavo Fring / Pexels, https://www.pexels.com/photo/4894938/
+Mock test 15 Q4: Tima Miroshnichenko / Pexels, https://www.pexels.com/photo/6196693/
+Mock test 16 Q3: Ono Kosuki / Pexels, https://www.pexels.com/photo/5647622/
+Mock test 16 Q4: Gustavo Fring / Pexels, https://www.pexels.com/photo/7156189/
+Mock test 17 Q3: Toomas Tartes / Unsplash, https://unsplash.com/photos/Yizrl9N_eDA
+Mock test 17 Q4: Elle Hughes / Pexels, https://www.pexels.com/photo/2696064/
+Mock test 18 Q3: Jeffrey Grospe / Unsplash, https://unsplash.com/photos/6djTDnq4Svw
+Mock test 18 Q4: Alexander Nadrilyanski / Pexels, https://www.pexels.com/photo/3684122/
+Mock test 19 Q3: Vika Glitter / Pexels, https://www.pexels.com/photo/1620929/
+Mock test 19 Q4: Austin Distel / Unsplash, https://unsplash.com/photos/rxpThOwuVgE
+Mock test 20 Q3: Roman Kraft / Unsplash, https://unsplash.com/photos/P8zDQz8Y2Vc
+Mock test 20 Q4: HiveBoxx / Unsplash, https://unsplash.com/photos/deX-KChuboY
+Part 2 photo 1: Pavel Danilyuk / Pexels, https://www.pexels.com/photo/5807585/
+Part 2 photo 2: Buro Millennial / Pexels, https://www.pexels.com/photo/1438072/
+Part 2 photo 3: Kampus Production / Pexels, https://www.pexels.com/photo/8190804/
+Part 2 photo 4: Tiger Lily / Pexels
+Part 2 photo 5: Adina Lavinia Moldovan / Pexels, https://www.pexels.com/photo/1053536/
+Part 2 photo 6: Pavel Danilyuk / Pexels, https://www.pexels.com/photo/6809658/
+Part 2 photo 7: ThisisEngineering RAEng / Unsplash, https://unsplash.com/photos/mF6gB6hV5OU
+Part 2 photo 8: Brett Sayles / Pexels, https://www.pexels.com/photo/2479312/
+Part 2 photo 9: Kampus Production / Pexels, https://www.pexels.com/photo/7658782/
+Part 2 photo 10: Tima Miroshnichenko / Pexels, https://www.pexels.com/photo/6169668/
+Part 2 photo 11: Tima Miroshnichenko / Pexels, https://www.pexels.com/photo/6766291/
+Part 2 photo 12: Zan / Unsplash, https://unsplash.com/photos/Ges9JnR0LGI
+Part 2 photo 13: The MacDuffie School / Pexels, https://www.pexels.com/photo/9655043/
+Part 2 photo 14: Pavel Danilyuk / Pexels, https://www.pexels.com/photo/5623638/
+Part 2 photo 15: Blake Wisz / Unsplash, https://unsplash.com/photos/Kx3o6_m1Yv8
+Part 2 photo 16: Frederik Rosar / Unsplash, https://unsplash.com/photos/NDSZcCfnsbY
+Part 2 photo 17: Kampus Production / Pexels, https://www.pexels.com/photo/8941569/
+Part 2 photo 18: Anna Shvets / Pexels, https://www.pexels.com/photo/5029859/
+Part 2 photo 19: Christina @ wocintechchat.com / Unsplash, https://unsplash.com/photos/VpcgTEKerEQ
+Part 2 photo 20: Mikhail Nilov / Pexels, https://www.pexels.com/photo/9242834/

@@ -10,6 +10,7 @@ function tests(){
       p4:{ko:x.ko4,t:T.info.title,m:T.info.meta,rows:T.info.rows,call:T.caller,q:T.p4,a:[7,8,9].map(k=>fx[k+1]||m[k]),f:x.f},
       p5:{ko:x.ko5,ty:x.ty,q:T.q11,a:fx[11]||m[10],u:x.u[3],st:x.st}}});
   if(has('t11'))out.push(...require(S+'t11.js'));
+  out.forEach((t,i)=>{t.ph=[2*i+1,2*i+2]}); // every test has its own two photos
   return out;
 }
 module.exports={tests,has,S,load:f=>has(f)?require(S+f+'.js'):null};

@@ -30,7 +30,13 @@ export async function loadSessions(){
       const s={id:x.id,kind:'test',set:x.t,mode:'real',old:1,title:`모의고사 ${x.t+1}회`,items:[1,2,3,4,5,6,7,8,9,10,11].map(n=>({k:`t${x.t}.${n}`,...(x.ns.includes(n)?{rec:`rec_${x.id}_${n}`}:{})})),pos:11,end:1};
       for(const n of x.ns){const k=`t${x.t}.${n}`,d=S.done[k]||(S.done[k]={c:0});d.c++;d.t=Math.max(d.t||0,x.id)}SESS.push(s);await kv.set('s_'+s.id,s)}
     SESS.sort((a,b)=>b.id-a.id);S.mig=1;save()}catch(e){console.warn('mig',e)}}
+  await newPhotos().catch(e=>console.warn('photos',e));
 }
+// the first 20 photos were replaced on 1 January 2027: answers about them keep their text and score, but are not compared with the new photos
+const P2=/^(d2\.|t\d+\.[34]$)/;
+export const oldPhotos=s=>{let n=0;for(const x of s.items||[])if(P2.test(x.k)&&!x.o&&(x.rec||x.gone||x.st||x.text!=null||x.p!=null)){x.o=1;n++}return n};
+export const dropOld=D=>{for(const k in D)if(P2.test(k))delete D[k]};
+async function newPhotos(){if(S.cv===2)return;for(const s of SESS)if(oldPhotos(s))await kv.set('s_'+s.id,s);dropOld(S.done);S.cv=2;save()}
 const timers={};
 export function saveS(s,now){clearTimeout(timers[s.id]);const w=()=>{delete timers[s.id];return kv.set('s_'+s.id,s).catch(e=>{console.warn(e)})};if(now)return w();timers[s.id]=setTimeout(w,250)}
 export const flush=()=>{for(const id in timers){const s=SESS.find(x=>x.id==id);if(s)saveS(s,true)}};

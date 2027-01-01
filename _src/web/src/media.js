@@ -54,7 +54,7 @@ export const mic={tok:0,st:null,an:null,src:null,mr:null,ch:[],buf:null,noise:-6
   hold(on){const m=this.mr;try{if(m&&on&&m.state==='recording')m.pause();else if(m&&!on&&m.state==='paused')m.resume()}catch(e){}},
   stop(){const m=this.mr;this.mr=null;if(!m)return Promise.resolve(null);return new Promise(r=>{let d=false;const f=()=>{if(d)return;d=true;r(this.ch.length?new Blob(this.ch,{type:m.mimeType||'audio/webm'}):null)};m.onstop=f;setTimeout(f,2500);try{m.state==='inactive'?f():m.stop()}catch(e){f()}})}};
 // scrolling level meter
-export function meter(cv,onf){const g=cv.getContext('2d'),B=46;let h=new Array(B).fill(0),on=true,last=0;const css=()=>getComputedStyle(document.documentElement);let col=css().getPropertyValue('--omr').trim(),line=css().getPropertyValue('--line').trim();
+export function meter(cv,onf){const g=cv.getContext('2d'),B=46;let h=new Array(B).fill(0),on=true,last=0;const cs=getComputedStyle(cv),col=cs.getPropertyValue('--w1').trim(),line=cs.getPropertyValue('--w0').trim();
   const f=t=>{if(!on)return;requestAnimationFrame(f);if(t-last<50)return;last=t;const d=mic.level(),v=Math.max(0,Math.min(1,(d+62)/48)),vo=mic.voice(d);h.push(v);h.shift();onf&&onf(d,vo,t);
     const r=Math.min(2,devicePixelRatio||1),w=cv.clientWidth,H=cv.clientHeight;if(cv.width!==Math.round(w*r)){cv.width=Math.round(w*r);cv.height=Math.round(H*r)}g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,H);const s=w/B;h.forEach((x,i)=>{const y=Math.max(2,x*(H-4));g.fillStyle=x>.12?col:line;g.beginPath();g.roundRect?g.roundRect(i*s+1,(H-y)/2,Math.max(2,s-2.5),y,2):g.rect(i*s+1,(H-y)/2,s-2.5,y);g.fill()})};
   requestAnimationFrame(f);return()=>{on=false;const w=cv.clientWidth;g.clearRect(0,0,cv.width,cv.height)}}
@@ -62,9 +62,9 @@ export async function decode(blob,rate=16000){const ab=await blob.arrayBuffer(),
 export function peaks(p,n=150){const o=new Uint8Array(n),s=p.length/n;let m=.02;const v=new Float32Array(n);for(let i=0;i<n;i++){let a=0;for(let j=Math.floor(i*s);j<Math.floor((i+1)*s);j++){const q=Math.abs(p[j]);if(q>a)a=q}v[i]=a;if(a>m)m=a}for(let i=0;i<n;i++)o[i]=Math.round(v[i]/m*255);return o}
 /* ---- my recording: waveform with the pauses marked, exact seeking ---- */
 let wp=null;const wcache=new Map();
-export function drawWave(cv,pk,seg,dur,pos=0){const r=Math.min(2,devicePixelRatio||1),w=cv.clientWidth,H=cv.clientHeight;if(!w)return;cv.width=w*r;cv.height=H*r;const g=cv.getContext('2d'),cs=getComputedStyle(document.documentElement),c=n=>cs.getPropertyValue(n).trim();g.scale(r,r);
-  if(seg&&dur){let e=0;const gap=(a,b)=>{if(b-a>=1.5){g.fillStyle=b-a>=3?c('--pent'):c('--ambert');g.fillRect(a/dur*w,0,(b-a)/dur*w,H)}};seg.forEach(s=>{gap(e,s[0]);e=s[1]});}
-  const n=pk.length,s=w/n,x=pos/(dur||1)*w;for(let i=0;i<n;i++){const h=Math.max(2,pk[i]/255*(H-8));g.fillStyle=i*s<x?c('--pen'):c('--omr');g.fillRect(i*s,(H-h)/2,Math.max(1,s-1),h)}}
+export function drawWave(cv,pk,seg,dur,pos=0){const r=Math.min(2,devicePixelRatio||1),w=cv.clientWidth,H=cv.clientHeight;if(!w)return;cv.width=w*r;cv.height=H*r;const g=cv.getContext('2d'),cs=getComputedStyle(cv),c=n=>cs.getPropertyValue(n).trim();g.scale(r,r);
+  if(seg&&dur){let e=0;const gap=(a,b)=>{if(b-a>=1.5){g.fillStyle=b-a>=3?c('--g2'):c('--g1');g.beginPath();g.roundRect?g.roundRect(a/dur*w,0,(b-a)/dur*w,H,6):g.rect(a/dur*w,0,(b-a)/dur*w,H);g.fill()}};seg.forEach(s=>{gap(e,s[0]);e=s[1]});}
+  const N=Math.max(24,Math.min(pk.length,Math.floor(w/4.2))),s=w/N,x=pos/(dur||1)*w,A=c('--wp'),Z=c('--w1');for(let i=0;i<N;i++){let m=0;for(let j=Math.floor(i*pk.length/N);j<(i+1)*pk.length/N;j++)if(pk[j]>m)m=pk[j];const h=Math.max(3,m/255*(H-8));g.fillStyle=i*s<x?A:Z;g.beginPath();g.roundRect?g.roundRect(i*s+.6,(H-h)/2,Math.max(1.6,s-1.6),h,1.5):g.rect(i*s+.6,(H-h)/2,Math.max(1.6,s-1.6),h);g.fill()}}
 const wsay=(rec,on,t)=>document.dispatchEvent(new CustomEvent('wv',{detail:{rec,on,t}}));
 export function waveStop(){if(wp){const p=wp;wp=null;clearInterval(p.iv);try{p.n.onended=null;p.n.stop()}catch(e){}p.fin('stop');wsay(p.rec,false,p.now())}}
 export const wavePlaying=()=>wp&&wp.rec;

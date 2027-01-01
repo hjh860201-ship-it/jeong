@@ -7,7 +7,7 @@ module.exports={parts:[
  miss:[['a, the, -s, -ed를 빼고 읽기','끝소리까지 읽기','받아쓴 글자에서 자주 빠지는 부분이에요'],['틀리면 문장 처음으로 돌아가기','그 단어만 고쳐 읽기','같은 문장을 두 번 읽으면 흐름이 끊겨요'],['모르는 이름에서 머뭇거리기','철자대로 자신 있게 읽기','정확한 발음보다 멈춤이 더 크게 들려요']],
  frames:[]},
 {id:2,name:'사진 묘사',en:'Describe a picture',qs:'Q3–4',prep:45,resp:30,max:3,crit:'발음·억양 + 문법, 어휘, 내용의 연결',pass:'5문장 이상, 장소·인물·주변·느낌 모두 말하기',
- one:'순서를 고정하세요. 장소 → 중심 인물 → 주변 → 배경 → 느낌. 순서가 정해져 있으면 준비 시간을 단어 찾는 데만 쓸 수 있어요.',
+ one:'순서를 고정하세요. 장소, 중심 인물, 주변, 배경, 느낌 순서예요. 순서가 정해져 있으면 준비 시간을 단어 찾는 데만 쓸 수 있어요.',
  order:[['준비 45초',['장소 단어 1개','사람마다 동작 1개 + 옷 1개','눈에 띄는 물건 2개와 위치','느낌 한 문장']],['답변 30초',['장소 1문장, 중심 2문장, 주변 2문장, 배경·느낌 1~2문장','단어가 안 떠오르면 색·개수·위치로 바꿔 말하기']]],
  rules:[['장소 앞 전치사','in a park / office / library / classroom / supermarket','at an airport / a beach / a concert / a train station'],['사람은 is + -ing','지금 하는 동작으로 말해요.','A man *is washing* a car.'],['물건은 There is / are','하나면 is, 여럿이면 are.','There *are* some papers on the table.']],
  miss:[['A woman wearing a hat.','A woman is wearing a hat.','is가 빠지면 문장이 아니에요'],['There is many people.','There are many people.','여럿이면 are'],['In the left side','On the left side','on the left / on the right'],['I can see a man is sitting.','I can see a man sitting.','see + 사람 + -ing'],['She is wear glasses.','She is wearing glasses.','is 뒤에는 -ing']],
