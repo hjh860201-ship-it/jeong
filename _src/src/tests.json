@@ -1,0 +1,2258 @@
+[
+ {
+  "r": [
+   "*Welcome* to the *Riverside* Community Center's / *annual* spring *festival*. // Today,^ / you can enjoy live *music*,^ local *food*,^ and *craft* workshops_ / for *all* ages. // If you'd like to *join* a workshop,^ / please *sign up* at the *information* desk / near the *main* entrance. // Our *volunteers* / will be *happy* to help you. // *Thank* you for coming,^ / and have a *wonderful* day!",
+   "*Attention*, passengers. // *Flight* *{237|two thirty-seven}* to *Singapore* / has been *delayed* / due to *bad* weather. // The *new* departure time / is *{4:30|four thirty}* P.M. // Passengers are asked to *remain* / in the *waiting* area / near *Gate* *{12|twelve}*. // Meal *vouchers*,^ *snacks*,^ and *drinks*_ / are *available* at the *service* counter. // We *apologize* for the inconvenience / and *appreciate* your patience."
+  ],
+  "ph": [
+   1,
+   2
+  ],
+  "p3": {
+   "ko": "스마트폰",
+   "intro": "Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about smartphones.",
+   "q": [
+    "How often do you use your smartphone, and what do you usually use it for?",
+    "Have you ever bought a smartphone online? Why or why not?",
+    "When you buy a new smartphone, which of the following is the most important to you? Price, battery life, or camera quality? Why?"
+   ],
+   "a": [
+    "I use my smartphone every day, almost all the time. I usually use it to check the news, send messages, and watch videos. It's part of my daily life.",
+    "No, I haven't. I prefer to buy a smartphone at a store, because I can see and touch it before I buy it. It's more reliable, so I can trust the product.",
+    "I think battery life is the most important to me. I use my smartphone all day for work and for personal things, so I really need a long battery life. For example, last year my old phone's battery ran out during a business trip, and I couldn't contact my coworkers. It was very stressful. That's why I think battery life is the most important."
+   ],
+   "u": [
+    [
+     "3.29",
+     "3.7"
+    ],
+    [
+     "3.25",
+     "3.6"
+    ],
+    [
+     "3.20",
+     "3.21",
+     "3.36"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "세미나 일정",
+   "t": "Global Business Leadership Seminar",
+   "m": "Grand Hotel, Conference Hall B · Saturday, May 18 · Registration fee: $80 (lunch included)",
+   "rows": [
+    [
+     "9:00 – 9:30",
+     "Registration & Welcome Coffee"
+    ],
+    [
+     "9:30 – 10:30",
+     "Keynote: Leading in a Changing Market — Dr. Karen Lee"
+    ],
+    [
+     "10:45 – 12:00",
+     "Workshop: Effective Team Communication"
+    ],
+    [
+     "12:00 – 1:00",
+     "Lunch (Main Restaurant)"
+    ],
+    [
+     "1:00 – 2:15",
+     "Panel: Building a Strong Company Culture"
+    ],
+    [
+     "2:30 – 3:30",
+     "Workshop: Managing Remote Teams — Michael Brown"
+    ],
+    [
+     "3:30 – 4:00",
+     "Closing Remarks"
+    ]
+   ],
+   "call": "Hi, I'm planning to attend the leadership seminar this weekend, but I lost my copy of the schedule. I was hoping you could answer a few questions for me.",
+   "q": [
+    "Where is the seminar going to be held, and what time does it start?",
+    "I heard that lunch is not provided, so I need to bring my own. Is that right?",
+    "Could you give me all the details about the sessions scheduled in the afternoon?"
+   ],
+   "a": [
+    "The seminar will be held at the Grand Hotel, in Conference Hall B, and it starts at 9 a.m. with registration and welcome coffee.",
+    "Actually, I'm afraid you have the wrong information. Lunch is included in the registration fee, so you don't need to bring your own. It will be served at the main restaurant from 12 to 1.",
+    "Sure, there are three sessions in the afternoon. First, from 1:00 to 2:15, there will be a panel discussion on building a strong company culture. After that, from 2:30 to 3:30, Michael Brown will lead a workshop on managing remote teams. Finally, the seminar ends with closing remarks from 3:30 to 4:00."
+   ],
+   "f": [
+    [
+     "grand hotel",
+     "hall b|conference hall",
+     "@9:00"
+    ],
+    [
+     "#neg",
+     "lunch",
+     "included|provided|include"
+    ],
+    [
+     "@1:00",
+     "panel|culture",
+     "@2:30",
+     "remote|michael",
+     "@3:30|closing"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "재택근무",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? Companies should allow employees to work from home at least two days a week. Give specific reasons and examples to support your opinion.",
+   "a": "I agree that companies should allow employees to work from home at least two days a week. First of all, employees can save a lot of time, because they don't have to commute. Second, they can focus better on important work in a quiet place. From my experience, last winter my team tried working from home on Fridays for one month. At first, my manager was worried about communication. However, we had a short video meeting every morning, so everyone knew what to do. Since nobody interrupted me, I finished my monthly report in half a day. Before that, it usually took me a whole day. That's why I think companies should allow employees to work from home.",
+   "u": [
+    "3.45",
+    "5.17",
+    "5.18",
+    "5.37"
+   ],
+   "st": 5
+  }
+ },
+ {
+  "r": [
+   "*Thank* you for *shopping* at *Green* Market. // This week *only*,^ / all fresh *fruits*,^ *vegetables*,^ and *dairy* products_ / are *twenty* percent off. // *Don't* forget to visit / our *new* bakery section,^ / where you can *try* / freshly baked *bread* and *cookies*. // *Members* can also receive / *free* delivery / on orders over *fifty* dollars. // We *hope* you *enjoy* your shopping!",
+   "Good *evening*,^ / and *welcome* to *Business* Today. // On *tonight's* program,^ / we'll talk with *three* experts / about online *shopping*,^ remote *work*,^ and electric *vehicles*._ // *Later* in the show,^ / we'll share some *useful* tips / for saving *money* / on your *monthly* bills. // But *first*,^ / let's take a *look* / at today's *top* headlines."
+  ],
+  "ph": [
+   3,
+   4
+  ],
+  "p3": {
+   "ko": "운동",
+   "intro": "Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about exercise.",
+   "q": [
+    "When was the last time you exercised, and what did you do?",
+    "Do you prefer to exercise alone or with other people? Why?",
+    "If a new fitness center opened in your neighborhood, which of the following would be the most important to you? Price, location, or equipment? Why?"
+   ],
+   "a": [
+    "The last time I exercised was yesterday. I went running in a park near my home after work, for about thirty minutes.",
+    "I prefer to exercise alone, because I can make my own schedule. I don't have to waste time waiting for others, so I can save time.",
+    "I think location is the most important to me. If the fitness center is close to my home, I can go there often. For example, last year I signed up for a gym, but it was too far, so I didn't go very often. It was a waste of money. That's why location is the most important to me."
+   ],
+   "u": [
+    [
+     "3.1",
+     "3.37"
+    ],
+    [
+     "5.17",
+     "3.43"
+    ],
+    [
+     "3.4",
+     "3.19",
+     "3.8"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "출장 일정표",
+   "t": "Business Trip Itinerary — Daniel Park",
+   "m": "Destination: Tokyo, Japan · Hotel: Sakura Business Hotel",
+   "rows": [
+    [
+     "Mon 8:40 a.m.",
+     "Depart Incheon — Sky Air, Flight SA 712"
+    ],
+    [
+     "Mon 11:10 a.m.",
+     "Arrive Tokyo Haneda"
+    ],
+    [
+     "Mon 7:00 p.m.",
+     "Dinner with clients — Hana Restaurant"
+    ],
+    [
+     "Wed 10:00 a.m.",
+     "Factory tour — Tokyo Plant"
+    ],
+    [
+     "Wed 2:00 p.m.",
+     "Meeting with Sales Team — Conference Room A"
+    ],
+    [
+     "Wed 6:30 p.m.",
+     "Farewell reception (canceled)"
+    ],
+    [
+     "Thu 5:20 p.m.",
+     "Depart Tokyo — Sky Air, Flight SA 715"
+    ]
+   ],
+   "call": "Hi, this is Daniel. I'm on my way to the airport, but I don't have my itinerary with me. Could you check a few things for me?",
+   "q": [
+    "What time does my flight leave on Monday, and which airline am I flying with?",
+    "I think I have a dinner with clients on Tuesday evening. Is that right?",
+    "Can you tell me everything that's scheduled for Wednesday?"
+   ],
+   "a": [
+    "Your flight leaves at 8:40 a.m. on Monday, and you're flying with Sky Air, Flight SA 712.",
+    "Actually, I'm afraid you have the wrong information. The dinner with your clients is on Monday evening, not Tuesday. It starts at 7 p.m. at Hana Restaurant.",
+    "Sure, you have two things scheduled on Wednesday. First, at 10 a.m., you'll go on a factory tour at the Tokyo Plant. Then, at 2 p.m., you have a meeting with the sales team in Conference Room A. There was a farewell reception at 6:30 p.m., but it has been canceled."
+   ],
+   "f": [
+    [
+     "@8:40",
+     "sky air",
+     "712"
+    ],
+    [
+     "#neg",
+     "monday",
+     "@7:00",
+     "hana"
+    ],
+    [
+     "@10:00",
+     "factory",
+     "@2:00",
+     "sales|meeting",
+     "room a",
+     "cancel"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "큰 회사 · 작은 회사",
+   "ty": "prefer",
+   "q": "Some people prefer to work for a large company, while others prefer to work for a small company. Which do you prefer and why? Give specific reasons and examples to support your opinion.",
+   "a": "I prefer to work for a large company. First of all, large companies usually have good training programs, so employees can learn new skills for free. Also, there are many experienced coworkers, so I can get useful advice from them. For example, a close friend of mine started his career at a small company. Since there were only six people in the office, he had to do everything by himself, and nobody had time to teach him. Two years later, he moved to a large company. In the first month, he took a training course every week, and a senior coworker helped him with his projects. Now he is much more confident and satisfied with his job. That's why I prefer to work for a large company.",
+   "u": [
+    "5.13",
+    "5.36",
+    "5.1"
+   ],
+   "st": 2
+  }
+ },
+ {
+  "r": [
+   "*Thank* you for calling / *Star* Electronics *customer* service. // If you have a *question* about your *order*,^ / press *one*. // To *request* a repair,^ *speak* with a technician,^ or *check* your warranty,_ / press *two*. // For all *other* inquiries,^ / please *stay* on the line. // A customer service *representative* / will be with you *shortly*.",
+   "Are you *looking* for a *comfortable* place / to *relax* this summer?^ // Visit *Ocean* View *Resort*,^ / located just *minutes* from the beach. // Our resort offers *spacious* rooms,^ two *outdoor* pools,^ and a *fitness* center._ // *Book* your stay before June *thirtieth* / and receive a *free* breakfast / *every* morning. // *Call* us today / to make a *reservation*!"
+  ],
+  "ph": [
+   5,
+   6
+  ],
+  "p3": {
+   "ko": "독서",
+   "intro": "Imagine that a British marketing firm is doing research in your area. You have agreed to participate in a telephone interview about reading.",
+   "q": [
+    "How often do you read books, and where do you usually read?",
+    "Do you prefer to read paper books or e-books? Why?",
+    "What are the advantages of buying books at a bookstore instead of online?"
+   ],
+   "a": [
+    "I read books about twice a month. I usually read at home before I go to bed, because it's quiet and it relieves my stress.",
+    "I prefer e-books, because I can read them on my smartphone anytime, anywhere. They're also cheaper than paper books, so I can save money.",
+    "There are some advantages. First, I can look at the books directly, so I can choose a good book. Second, I can get the book right away. For example, last year I ordered a book online, but it came a week later. It was a waste of time. That's why I think buying books at a bookstore is better."
+   ],
+   "u": [
+    [
+     "3.1",
+     "3.30"
+    ],
+    [
+     "3.7",
+     "3.2"
+    ],
+    [
+     "3.6",
+     "3.19"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "도서관 행사",
+   "t": "Hillside Public Library — Weekly Events",
+   "m": "Open Mon–Sat 9 a.m.–8 p.m. · All events are free (registration required)",
+   "rows": [
+    [
+     "Mon 10:00 a.m.",
+     "Story Time for Kids (ages 3–6) — Room 101"
+    ],
+    [
+     "Tue 7:00 p.m.",
+     "Book Club: The Silent River — Room 204"
+    ],
+    [
+     "Wed 2:00 p.m.",
+     "Computer Skills for Beginners — Media Lab"
+    ],
+    [
+     "Thu 6:30 p.m.",
+     "Author Talk: Emma Wilson — Main Hall"
+    ],
+    [
+     "Fri 4:00 p.m.",
+     "Movie Screening (canceled)"
+    ],
+    [
+     "Sat 11:00 a.m.",
+     "Resume Writing Workshop — Room 204"
+    ]
+   ],
+   "call": "Hi, I saw a poster about your library events this week, but I didn't write down the details. Could you help me?",
+   "q": [
+    "What time does the library open, and do I have to pay for the events?",
+    "I heard there's a movie screening on Friday. Is that right?",
+    "Could you tell me about all the events held in Room 204?"
+   ],
+   "a": [
+    "The library opens at 9 a.m., Monday through Saturday. And you don't have to pay for the events. They're all free, but you need to register.",
+    "Actually, I'm afraid that's not correct. The movie screening on Friday has been canceled. If you're interested, there's an author talk with Emma Wilson on Thursday at 6:30 p.m.",
+    "Sure. There are two events in Room 204. First, there's a book club meeting on Tuesday at 7 p.m. The book is The Silent River. Second, there's a resume writing workshop on Saturday at 11 a.m."
+   ],
+   "f": [
+    [
+     "@9:00",
+     "free|don't have to pay|do not have to pay|don't need to pay|no fee",
+     "regist|sign up"
+    ],
+    [
+     "#neg",
+     "cancel"
+    ],
+    [
+     "tuesday",
+     "@7:00",
+     "book club",
+     "saturday",
+     "@11:00",
+     "resume"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "어린이 컴퓨터 교육",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? Children should learn how to use computers before they start elementary school. Give specific reasons and examples to support your opinion.",
+   "a": "I agree that children should learn how to use computers before they start elementary school. First of all, computers are part of our daily life, so children need these skills as early as possible. Also, they can learn many new things in a fun way, such as numbers, colors, and foreign languages. From my experience, when I first used a computer in middle school, I was very slow. Since I didn't know how to type, it took me twice as long as my friends to finish my homework, and I fell behind in class. If I had learned it earlier, I could have enjoyed my classes more. That's why I think learning computer skills early is helpful for children.",
+   "u": [
+    "5.21",
+    "5.1",
+    "5.8"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "r": [
+   "Good *morning*, everyone,^ / and *welcome* to our *new* employee *orientation*. // *Today*,^ / you'll *learn* about our company's *history*,^ *policies*,^ and *benefits*._ // After a *short* coffee break,^ / you'll take a *tour* of the office / and *meet* your team *leaders*. // *Please* make sure you have / your *name* tag,^ employee *handbook*,^ and *parking* pass._ // Let's get *started*.",
+   "*Here* is your *local* weather report. // This *weekend*,^ / we'll have *sunny* skies on *Saturday*,^ / with temperatures reaching / *twenty-eight* degrees. // *However*,^ / *heavy* rain and *strong* winds / are *expected* on Sunday *afternoon*. // If you're planning *outdoor* activities,^ / *Saturday* will be the *better* choice. // *Don't* forget your *umbrella* on Sunday!"
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "p3": {
+   "ko": "요리 · 집밥",
+   "intro": "Imagine that a marketing company is doing research in your country. You have agreed to participate in a telephone interview about cooking and eating at home.",
+   "q": [
+    "How often do you cook at home, and what do you usually make?",
+    "Where do you usually buy groceries? Why?",
+    "Do you think it's a good idea to take a cooking class? Why or why not?"
+   ],
+   "a": [
+    "I cook at home about three times a week. I usually make simple dishes like kimchi stew or fried rice, because I don't have much time after work.",
+    "I usually buy groceries at a big supermarket near my home. It has good facilities, and the prices are reasonable, so I can buy everything at once.",
+    "Yes, I think it's a good idea. People can learn new things and eat healthier food. For example, last year my wife took a cooking class, and now she cooks many delicious dishes at home. It was very helpful for our family. That's why I think taking a cooking class is a good idea."
+   ],
+   "u": [
+    [
+     "3.30",
+     "3.2"
+    ],
+    [
+     "3.8",
+     "3.3"
+    ],
+    [
+     "5.1",
+     "3.24",
+     "3.40"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "면접 일정",
+   "t": "Job Interview Schedule — Marketing Assistant Position",
+   "m": "Thursday, March 14 · 5th Floor, Meeting Room C · Interviewer: Sarah Kim (HR Manager)",
+   "rows": [
+    [
+     "9:30 a.m.",
+     "Kevin Lee — Sales Associate, Top Mart"
+    ],
+    [
+     "10:30 a.m.",
+     "Jenny Cho — Marketing Intern, Blue Media"
+    ],
+    [
+     "11:30 a.m.",
+     "Brian Park (canceled)"
+    ],
+    [
+     "1:30 p.m.",
+     "Lisa Han — Marketing Coordinator, Sun Foods"
+    ],
+    [
+     "2:30 p.m.",
+     "Tom Yoon — Graphic Designer, Pixel Studio"
+    ]
+   ],
+   "call": "Hi, this is Sarah Kim. I'm supposed to do interviews on Thursday, but I left the schedule at the office. Could you answer a few questions for me?",
+   "q": [
+    "Where are the interviews going to take place, and who is my first interview with?",
+    "I think I have three interviews in the morning. Is that correct?",
+    "Could you give me the details of the interviews scheduled in the afternoon?"
+   ],
+   "a": [
+    "The interviews will take place in Meeting Room C on the fifth floor. Your first interview is with Kevin Lee at 9:30 a.m. He's currently a sales associate at Top Mart.",
+    "Actually, I'm afraid that's not correct. The interview with Brian Park at 11:30 has been canceled, so you only have two interviews in the morning.",
+    "Sure, you have two interviews in the afternoon. First, at 1:30 p.m., you'll meet Lisa Han. She's currently a marketing coordinator at Sun Foods. Then, at 2:30 p.m., you'll interview Tom Yoon. He's a graphic designer at Pixel Studio."
+   ],
+   "f": [
+    [
+     "room c",
+     "5 floor",
+     "kevin",
+     "@9:30"
+    ],
+    [
+     "#neg",
+     "2|two",
+     "brian|@11:30",
+     "cancel"
+    ],
+    [
+     "@1:30",
+     "lisa",
+     "coordinator|sun foods",
+     "@2:30",
+     "tom",
+     "designer|pixel"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "연봉 · 동료 관계",
+   "ty": "prefer",
+   "q": "Which do you think is more important when choosing a job: a high salary or a good relationship with coworkers? Give specific reasons and examples to support your opinion.",
+   "a": "I think a good relationship with coworkers is more important than a high salary. First of all, we spend most of our day at work, so a friendly work atmosphere is really important. If people don't get along, even a high salary can't make them happy. Also, coworkers who trust each other can communicate better and work more efficiently. From my experience, when I was in charge of a big event at work, I made a mistake with the schedule just two days before it. I was really embarrassed, but my coworkers stayed late and helped me call all the guests again. Thanks to them, the event went very well. That's why I think a good relationship with coworkers is more important.",
+   "u": [
+    "5.27",
+    "5.28",
+    "5.37"
+   ],
+   "st": 1
+  }
+ },
+ {
+  "r": [
+   "*Welcome* aboard the *City* Express train / bound for *Central* Station. // Our *next* stop / is *Lakeside* Park. // *Please* remember to take / *all* of your belongings,^ / including *bags*,^ *umbrellas*,^ and *laptops*,_ / when you *leave* the train. // For your *safety*,^ / please stand *behind* the *yellow* line / on the platform. // We *hope* you *enjoy* your trip.",
+   "Are you *tired* of *slow* internet at home?^ // *Fast* Net now offers / *high-speed* internet,^ *cable* TV,^ and *phone* service_ / at *one* low price. // *Sign* up this month,^ / and you'll get the first *three* months *free*. // Our *friendly* technicians / will install *everything* for you / at *no* extra cost. // *Visit* our website today / for *more* information!"
+  ],
+  "ph": [
+   9,
+   10
+  ],
+  "p3": {
+   "ko": "대중교통",
+   "intro": "Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about public transportation.",
+   "q": [
+    "How do you usually get to work, and how long does it take?",
+    "Do you think public transportation in your city is convenient? Why or why not?",
+    "If your city decided to improve public transportation, which of the following should it do first? Add more buses, extend operating hours, or lower fares? Why?"
+   ],
+   "a": [
+    "I usually drive to work, and it takes only about ten minutes. It's faster than the bus, so I can save a lot of time in the morning.",
+    "Yes, I think it's convenient, because there are many buses and subway lines. I can also check the bus schedule on my smartphone anytime, anywhere.",
+    "I think the city should add more buses first. During rush hour, buses are too crowded, and people have to wait a long time. For example, last year I took the bus to work for a few months, and I was often late because the buses were full. It was very stressful. That's why I think adding more buses is the most important."
+   ],
+   "u": [
+    [
+     "3.4"
+    ],
+    [
+     "3.35",
+     "3.7"
+    ],
+    [
+     "3.43",
+     "3.19",
+     "3.11"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "저녁 강좌",
+   "t": "Westbrook Community College — Fall Evening Classes",
+   "m": "September 2 – November 25 · Fee: $120 per class",
+   "rows": [
+    [
+     "Mon 7–9 p.m.",
+     "Basic Photography — Ryan Cole"
+    ],
+    [
+     "Tue 7–9 p.m.",
+     "Business English Writing — Amy Lin"
+    ],
+    [
+     "Wed 6–8 p.m.",
+     "Healthy Cooking — Maria Lopez"
+    ],
+    [
+     "Thu 7–9 p.m.",
+     "Yoga for Beginners — Hana Choi (full)"
+    ],
+    [
+     "Sat 10 a.m.–12 p.m.",
+     "Business English Speaking — Amy Lin"
+    ]
+   ],
+   "call": "Hello, I'm interested in taking an evening class this fall. Can I ask you a few questions?",
+   "q": [
+    "When does the fall session start, and how much does a class cost?",
+    "I'd like to sign up for the yoga class. It's still available, right?",
+    "I work in an office, so I want to improve my English. Can you tell me about the English classes you offer?"
+   ],
+   "a": [
+    "The fall session starts on September 2nd and runs until November 25th. Each class costs 120 dollars.",
+    "I'm sorry, but the yoga class for beginners on Thursday is already full, so you can't sign up for it.",
+    "Sure, we have two English classes, and both are taught by Amy Lin. First, there's Business English Writing on Tuesdays from 7 to 9 p.m. Second, there's Business English Speaking on Saturdays from 10 a.m. to 12 p.m."
+   ],
+   "f": [
+    [
+     "september 2",
+     "120"
+    ],
+    [
+     "#neg",
+     "full"
+    ],
+    [
+     "tuesday",
+     "@7:00",
+     "writing",
+     "saturday",
+     "@10:00",
+     "speaking",
+     "amy|lin"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "대도시 · 소도시",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? It is better to live in a big city than in a small town. Give specific reasons and examples to support your opinion.",
+   "a": "I disagree with the statement. I think it's better to live in a small town. First of all, the cost of living is too high in a big city. People have to pay a lot of money for housing, so it's hard to save money. Also, small towns are less crowded, so people can live more comfortably. For example, my cousin lived in a big city for three years. It took her more than an hour to get to work by subway, and she was always tired on weekends. Last year, she moved to a small town near the sea. Now she can walk to her office in ten minutes, and she has time to exercise after work. That's why I think living in a small town is better.",
+   "u": [
+    "5.11",
+    "3.42",
+    "5.20"
+   ],
+   "st": 5
+  }
+ },
+ {
+  "r": [
+   "*Attention*, shoppers. // Our store will be *closing* / in *fifteen* minutes. // Please bring your *final* purchases / to the *checkout* counters / at the *front* of the store. // If you need help finding an *item*,^ a *size*,^ or a *color*,_ / please *ask* one of our *staff* members. // We will open *again* tomorrow morning / at *ten* o'clock. // *Thank* you for shopping with us.",
+   "In today's *business* news,^ / *Blue* Tech announced / that it will open a *new* factory / in *Vietnam* next year. // The company expects the factory / to create about *two thousand* jobs. // *According* to the CEO,^ / the new facility will produce *smartphones*,^ *tablets*,^ and *smartwatches*._ // Blue Tech's *stock* price / rose by *five* percent / *after* the announcement."
+  ],
+  "ph": [
+   11,
+   12
+  ],
+  "p3": {
+   "ko": "휴가",
+   "intro": "Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about vacations.",
+   "q": [
+    "When was your last vacation, and where did you go?",
+    "Do you usually plan your trips in advance? Why or why not?",
+    "When you choose a hotel, which of the following is the most important to you? Price, location, or reviews? Why?"
+   ],
+   "a": [
+    "My last vacation was last summer. I went to Jeju Island with my family for three days, and we had a great time at the beach.",
+    "Yes, I usually plan my trips in advance, because I can get cheaper flights and hotels. If I book early, I can save a lot of money.",
+    "I think location is the most important. If the hotel is close to tourist attractions, I don't have to waste time on transportation. For example, last year I stayed at a cheap hotel far from the city, and I spent too much time on buses. It was a waste of time. That's why location is the most important to me."
+   ],
+   "u": [
+    [
+     "3.31",
+     "3.22"
+    ],
+    [
+     "3.2",
+     "3.18"
+    ],
+    [
+     "3.18",
+     "3.4"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "제주 여행 상품",
+   "t": "Sunrise Tours — Jeju Island 3-Day Package",
+   "m": "$450 per person (hotel & breakfast included) · Departure: Gimpo Airport",
+   "rows": [
+    [
+     "Day 1 9:00 a.m.",
+     "Flight to Jeju"
+    ],
+    [
+     "Day 1 2:00 p.m.",
+     "Hallasan Mountain hiking (3 hours)"
+    ],
+    [
+     "Day 1 7:00 p.m.",
+     "Welcome dinner — Black Pork BBQ"
+    ],
+    [
+     "Day 2 10:00 a.m.",
+     "Seongsan Sunrise Peak tour"
+    ],
+    [
+     "Day 2 3:00 p.m.",
+     "Free time at Hamdeok Beach"
+    ],
+    [
+     "Day 3 11:00 a.m.",
+     "Folk Village visit"
+    ],
+    [
+     "Day 3 5:00 p.m.",
+     "Flight to Gimpo"
+    ]
+   ],
+   "call": "Hi, I'm thinking about booking your Jeju Island tour package. Could you answer some questions for me?",
+   "q": [
+    "How much does the package cost, and where does the tour depart from?",
+    "I heard that I have to pay for breakfast separately. Is that true?",
+    "Could you tell me everything planned for the second day?"
+   ],
+   "a": [
+    "The package costs 450 dollars per person, and that includes the hotel and breakfast. The tour departs from Gimpo Airport.",
+    "Actually, that's not true. Breakfast is included in the package price, so you don't need to pay for it separately.",
+    "Sure. On the second day, there are two activities. First, at 10 a.m., you'll take a tour of Seongsan Sunrise Peak. Then, at 3 p.m., you'll have free time at Hamdeok Beach."
+   ],
+   "f": [
+    [
+     "450",
+     "gimpo|kimpo"
+    ],
+    [
+     "#neg",
+     "breakfast",
+     "included|include"
+    ],
+    [
+     "@10:00",
+     "seongsan|sunrise",
+     "@3:00",
+     "hamdeok|beach|free time"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "단체 여행 · 자유 여행",
+   "ty": "prefer",
+   "q": "Some people prefer to travel with a tour group, while others prefer to travel on their own. Which do you prefer and why? Give specific reasons and examples to support your opinion.",
+   "a": "I prefer to travel on my own rather than with a tour group. First of all, I can make my own schedule, so I have more freedom. If I like a place, I can stay there longer. Also, I don't have to wait for others. With a tour group, people often come back late to the bus, so everyone has to wait. From my experience, when I went to Busan with my friends two years ago, we planned everything by ourselves. On the second day, it suddenly started to rain, so we changed our plan and went to a small seafood restaurant that wasn't in any guidebook. The food was amazing, and the owner told us about a beautiful beach nearby. We couldn't have done that with a tour group. That's why I prefer to travel on my own.",
+   "u": [
+    "5.17",
+    "5.18",
+    "3.43"
+   ],
+   "st": 4
+  }
+ },
+ {
+  "r": [
+   "*Welcome* to the *City* Art Museum. // Our *current* exhibition features *paintings*,^ *photographs*,^ and *sculptures*_ / by *young* local artists. // Please *note* / that taking photos with a *flash* / is *not* allowed inside the galleries. // *Guided* tours begin *every* hour / at the *front* desk. // Our *gift* shop and *café* / are located on the *first* floor. // *Enjoy* your visit!",
+   "*Hello*,^ / this message is for *Mr.* *Johnson*. // This is *Linda* / from *Dr.* *Kim's* *dental* clinic. // I'm calling to *remind* you / of your *appointment* tomorrow / at *{3|three}* P.M. // Please arrive *ten* minutes early / to fill out some *forms*. // If you need to *change* or *cancel* your appointment,^ / please *call* us / at *{555-0192|five five five, oh one nine two}*. // *Thank* you,^ / and have a *nice* day."
+  ],
+  "ph": [
+   13,
+   14
+  ],
+  "p3": {
+   "ko": "온라인 쇼핑",
+   "intro": "Imagine that a marketing firm is doing research in your area. You have agreed to participate in a telephone interview about online shopping.",
+   "q": [
+    "How often do you shop online, and what do you usually buy?",
+    "Have you ever returned something you bought online? Why?",
+    "What are the disadvantages of shopping online?"
+   ],
+   "a": [
+    "I shop online about once a week. I usually buy clothes and household items, because it's convenient and they arrive the next day.",
+    "Yes, I have. Last month I bought a jacket online, but it was too small for me. So I returned it and bought a bigger one at a store.",
+    "There are some disadvantages. First, I can't see or touch the product before I buy it. Second, it takes time to get the product. For example, last year I bought shoes online, but the color was different from the picture. It was a waste of time to return them. That's why I think online shopping has some disadvantages."
+   ],
+   "u": [
+    [
+     "3.21",
+     "3.35"
+    ],
+    [
+     "3.19"
+    ],
+    [
+     "3.6",
+     "3.19",
+     "3.15"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "회사 야유회",
+   "t": "Annual Company Picnic",
+   "m": "Saturday, June 7 · Lakeside Park · Bus leaves the main office at 9:00 a.m.",
+   "rows": [
+    [
+     "10:00 a.m.",
+     "Welcome Speech — CEO"
+    ],
+    [
+     "10:30 a.m.",
+     "Team Games (soccer, relay race)"
+    ],
+    [
+     "12:00 p.m.",
+     "BBQ Lunch (provided)"
+    ],
+    [
+     "1:30 p.m.",
+     "Talent Show"
+    ],
+    [
+     "2:30 p.m.",
+     "Lucky Draw (prizes: tablet PC, gift cards)"
+    ],
+    [
+     "3:30 p.m.",
+     "Return to the office by bus"
+    ]
+   ],
+   "call": "Hi, I'm one of the new employees, and I'm going to the company picnic this Saturday. Could I ask you a few questions?",
+   "q": [
+    "Where is the picnic going to be held, and how do I get there?",
+    "I heard that we need to bring our own lunch. Is that right?",
+    "Can you tell me about all the activities after lunch?"
+   ],
+   "a": [
+    "The picnic will be held at Lakeside Park. A bus leaves the main office at 9 a.m., so you can take the bus there.",
+    "Actually, you don't need to bring your own lunch. A barbecue lunch will be provided for everyone at 12 p.m.",
+    "Sure. There are three activities after lunch. First, there's a talent show at 1:30 p.m. Then, at 2:30, there's a lucky draw, and the prizes are a tablet PC and gift cards. Finally, at 3:30, everyone will return to the office by bus."
+   ],
+   "f": [
+    [
+     "lakeside",
+     "bus",
+     "@9:00"
+    ],
+    [
+     "#neg|don't need|do not need",
+     "lunch|barbecue|bbq",
+     "provided|included|served"
+    ],
+    [
+     "@1:30",
+     "talent",
+     "@2:30",
+     "lucky draw|prize",
+     "@3:30",
+     "bus|office"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "팀 행사",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? Companies should hold team-building events, such as picnics or sports days, for their employees. Give specific reasons and examples to support your opinion.",
+   "a": "I agree that companies should hold team-building events for their employees. First of all, these events create a friendly work atmosphere. People from different departments can get to know each other, so they can communicate better at work. Also, employees can relieve their stress and come back to work with more energy. For example, last year my company had a sports day. I was on the same team as people from the sales department, and we won a soccer game together. Before that, I only knew their names. But after the event, I could call them anytime when I had a question, and we solved problems much faster. That's why I think team-building events are a good investment.",
+   "u": [
+    "5.27",
+    "5.28",
+    "5.29"
+   ],
+   "st": 1
+  }
+ },
+ {
+  "r": [
+   "*Welcome* to *Maple* Hotel. // *Check-in* begins at *three* P.M.,^ / and *check-out* is at *eleven* A.M. // *Breakfast* is served *every* morning / in the *lobby* restaurant / from *six-thirty* to *ten*. // Guests can use the *swimming* pool,^ *fitness* center,^ and *business* lounge_ / *free* of charge. // If you need *anything* during your stay,^ / please *call* the front desk. // *Enjoy* your stay!",
+   "Are you *looking* for a *career* / in the *fast-growing* technology industry?^ // *Join* us at the *Tech* Career Fair / next *Friday* / at the *City* Convention Center. // More than *fifty* companies,^ / including *software* developers,^ *manufacturers*,^ and *startups*,_ / will be there. // Bring *several* copies of your *resume* / and be *ready* for *on-site* interviews. // *Admission* is *free* for everyone."
+  ],
+  "ph": [
+   15,
+   16
+  ],
+  "p3": {
+   "ko": "영화",
+   "intro": "Imagine that a British marketing firm is doing research in your country. You have agreed to participate in a telephone interview about movies.",
+   "q": [
+    "When was the last time you watched a movie, and who did you watch it with?",
+    "Do you prefer to watch movies at a theater or at home? Why?",
+    "Do you think movie tickets are too expensive these days? Why or why not?"
+   ],
+   "a": [
+    "The last time I watched a movie was last weekend. I watched it with my wife at a theater, and we really enjoyed it.",
+    "I prefer to watch movies at home, because I feel more comfortable at home. Also, it's cheaper, so I can save money.",
+    "Yes, I think they're too expensive. These days, a ticket costs about fifteen thousand won, and popcorn is also expensive. For example, last month I went to the movies with my family, and we spent almost seventy thousand won. It was a waste of money. That's why I think movie tickets are too expensive."
+   ],
+   "u": [
+    [
+     "3.31",
+     "3.38"
+    ],
+    [
+     "3.44",
+     "3.2"
+    ],
+    [
+     "3.15",
+     "3.13"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "회의실 예약표",
+   "t": "Green Valley Hotel — Conference Room Reservations",
+   "m": "Monday, October 21",
+   "rows": [
+    [
+     "8:30–10:00 a.m.",
+     "Room A · Sales Team Meeting — ABC Corp. (20 people)"
+    ],
+    [
+     "10:30 a.m.–12:00 p.m.",
+     "Room B · New Product Presentation — Nova Cosmetics (35 people)"
+    ],
+    [
+     "12:00–1:30 p.m.",
+     "Room A · Business Lunch — Star Bank (10 people)"
+    ],
+    [
+     "2:00–4:00 p.m.",
+     "Room C · Training Session — Delta Logistics (50 people)"
+    ],
+    [
+     "4:30–6:00 p.m.",
+     "Room B · Job Interviews — Nova Cosmetics (canceled)"
+    ]
+   ],
+   "call": "Hi, this is Chris from the event team. I need to check today's conference room reservations, but I can't access the system right now.",
+   "q": [
+    "What is the first event of the day, and which room will it be in?",
+    "Nova Cosmetics is doing job interviews in Room B this afternoon, right?",
+    "Can you tell me all the details about the reservations for Room A?"
+   ],
+   "a": [
+    "The first event of the day is a sales team meeting for ABC Corporation. It will be held in Room A from 8:30 to 10 a.m.",
+    "Actually, I'm afraid that's not correct. The job interviews for Nova Cosmetics have been canceled, so Room B is available this afternoon.",
+    "Sure. There are two reservations for Room A. First, ABC Corporation has a sales team meeting from 8:30 to 10 a.m. for 20 people. Second, Star Bank has a business lunch from 12 to 1:30 p.m. for 10 people."
+   ],
+   "f": [
+    [
+     "sales|abc",
+     "room a",
+     "@8:30"
+    ],
+    [
+     "#neg",
+     "cancel"
+    ],
+    [
+     "@8:30",
+     "sales|abc",
+     "20",
+     "@12:00|noon",
+     "lunch|star bank",
+     "10"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "학원 수업 · 온라인 독학",
+   "ty": "prefer",
+   "q": "Which is a better way to learn a new skill: taking a class with a teacher or learning by yourself online? Give specific reasons and examples to support your opinion.",
+   "a": "I think taking a class with a teacher is a better way to learn a new skill. First of all, I can get an immediate response when I have a question. If I study alone, I sometimes waste a lot of time on one small problem. Also, I can focus better, because I have to go to class at a fixed time. From my experience, when I tried to learn English online by myself, I often got distracted by my smartphone and stopped studying after two weeks. So I signed up for a small class near my office. My teacher corrected my mistakes right away, and my classmates motivated me. As a result, I studied for six months without giving up. That's why I think taking a class with a teacher is better.",
+   "u": [
+    "5.25",
+    "5.15",
+    "5.5"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "r": [
+   "*Thank* you for joining today's *webinar* / on *time* management. // In the next *hour*,^ / we'll discuss how to set *clear* goals,^ *plan* your schedule,^ and avoid *distractions*_ at work. // At the *end* of the session,^ / there will be *time* for *questions*. // If you have any *technical* problems,^ / please send a *message* / in the *chat* window. // Let's *begin*.",
+   "This is a *reminder* / that the *third* floor parking lot / will be *closed* for repairs / from *Monday* to *Wednesday*. // *During* this time,^ / employees are asked to park / on the *first* or *second* floor,^ / or use the *public* parking lot / *across* the street. // We *apologize* for any inconvenience. // If you have *questions*,^ / please *contact* the *facilities* team."
+  ],
+  "ph": [
+   17,
+   18
+  ],
+  "p3": {
+   "ko": "커피숍",
+   "intro": "Imagine that a marketing firm is doing research in your country. You have agreed to participate in a telephone interview about coffee shops.",
+   "q": [
+    "How often do you go to coffee shops, and who do you usually go with?",
+    "What do you usually order at a coffee shop? Why?",
+    "If a new coffee shop opened near your home, what would make you visit it often? Why?"
+   ],
+   "a": [
+    "I go to coffee shops about twice a week. I usually go with my coworkers after lunch, and we talk about our weekends.",
+    "I usually order an iced Americano, because it's cheaper than other drinks and it helps me stay awake at work.",
+    "I think a comfortable place to sit would make me visit often. If the shop is quiet and comfortable, I can relax and focus better. For example, last year a new café with big sofas opened near my home, and I went there almost every weekend. It really relieved my stress. That's why I think a comfortable environment is the most important."
+   ],
+   "u": [
+    [
+     "3.5",
+     "3.29"
+    ],
+    [
+     "3.2"
+    ],
+    [
+     "3.23",
+     "3.42"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "헬스장 수업표",
+   "t": "Total Fitness Center — Group Class Schedule",
+   "m": "Monthly membership: $60 (all classes included) · Open 6 a.m.–11 p.m. (closed Sundays)",
+   "rows": [
+    [
+     "Mon / Wed 6:30 a.m.",
+     "Morning Yoga — Studio 1"
+    ],
+    [
+     "Mon / Wed 7:00 p.m.",
+     "Spinning — Studio 2"
+    ],
+    [
+     "Tue / Thu 12:10 p.m.",
+     "Lunch Pilates (30 min) — Studio 1"
+    ],
+    [
+     "Tue / Thu 8:00 p.m.",
+     "Boxing — Studio 3"
+    ],
+    [
+     "Sat 10:00 a.m.",
+     "Zumba — Studio 2"
+    ]
+   ],
+   "call": "Hi, I just moved to this area, and I'm thinking about joining your gym. Could you give me some information?",
+   "q": [
+    "What are your opening hours, and how much is the monthly membership?",
+    "I work on weekends, so I can only come on Sundays. Can I take a class on Sunday?",
+    "Can you tell me about all the classes on Tuesdays and Thursdays?"
+   ],
+   "a": [
+    "We're open from 6 a.m. to 11 p.m., and we're closed on Sundays. The monthly membership is 60 dollars, and all classes are included.",
+    "I'm sorry, but our gym is closed on Sundays, so there are no classes on that day. We're only open from Monday to Saturday.",
+    "Sure. There are two classes on Tuesdays and Thursdays. First, there's a 30-minute Lunch Pilates class at 12:10 p.m. in Studio 1. Second, there's a boxing class at 8 p.m. in Studio 3."
+   ],
+   "f": [
+    [
+     "@6:00",
+     "@11:00",
+     "60"
+    ],
+    [
+     "#neg",
+     "closed|no class",
+     "sunday"
+    ],
+    [
+     "@12:10",
+     "pilates",
+     "studio 1",
+     "@8:00",
+     "boxing",
+     "studio 3"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "운동과 스트레스",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? The best way to reduce stress is to exercise regularly. Give specific reasons and examples to support your opinion.",
+   "a": "I agree that the best way to reduce stress is to exercise regularly. First of all, people can forget their worries while they are moving their bodies. After exercise, they feel refreshed and sleep better at night. Also, it doesn't cost much, because anyone can walk or run outside for free. From my experience, when I was preparing for an important exam, I was under a lot of stress and couldn't sleep well. A friend of mine recommended swimming, so I started going to a pool near my home every morning. After about a month, I could sleep better and focus for a longer time. I even passed the exam with a good score. That's why I think regular exercise is the best way to reduce stress.",
+   "u": [
+    "3.1",
+    "3.38"
+   ],
+   "st": 3
+  }
+ },
+ {
+  "r": [
+   "Good *afternoon*,^ / and *welcome* to the *Global* *Semiconductor* Expo. // *This* year,^ / more than *two hundred* companies / are showing their *latest* chips,^ *equipment*,^ and *testing* solutions._ // Please visit the *main* stage at *two* o'clock / for a *special* talk / about the *future* of *artificial* intelligence. // *Maps* are available / at the *registration* desk. // *Enjoy* the exhibition!",
+   "*Attention*, all *staff*. // The *fire* alarm system / will be *tested* tomorrow morning / between *nine* and *ten*. // *During* this time,^ / you may hear the alarm *several* times. // There is *no* need to *leave* the building / unless you hear an *announcement*. // Please continue working as *usual*. // *Thank* you for your *cooperation* / and *understanding*."
+  ],
+  "ph": [
+   19,
+   20
+  ],
+  "p3": {
+   "ko": "온라인 회의",
+   "intro": "Imagine that a technology company is doing research in your country. You have agreed to participate in a telephone interview about online meetings.",
+   "q": [
+    "How often do you have online meetings, and what program do you usually use?",
+    "Do you prefer online meetings or face-to-face meetings? Why?",
+    "What are the advantages of online meetings for companies?"
+   ],
+   "a": [
+    "I have online meetings about twice a week. I usually use Microsoft Teams, because my company uses it for all of our meetings.",
+    "I prefer face-to-face meetings, because I can understand the speaker's feelings more accurately. It also causes less misunderstanding, so we can make decisions faster.",
+    "There are some advantages. First, employees don't have to waste time going to meetings, so they can save time. Second, companies can save money on travel. For example, last year our team had meetings with an overseas customer online, so we didn't need to go on business trips. It was very helpful. That's why online meetings are good for companies."
+   ],
+   "u": [
+    [
+     "3.35",
+     "3.21"
+    ],
+    [
+     "5.26",
+     "3.46",
+     "3.47"
+    ],
+    [
+     "5.22",
+     "5.10",
+     "3.45"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "품질 교육 일정",
+   "t": "Quality Management Training — 2-Day Workshop",
+   "m": "Training Center, Room 301 · Fee: $200 (lunch & materials included)",
+   "rows": [
+    [
+     "Day 1 9:00 a.m.",
+     "Introduction to Quality Systems — David Lee"
+    ],
+    [
+     "Day 1 11:00 a.m.",
+     "Root Cause Analysis Methods — Grace Park"
+    ],
+    [
+     "Day 1 2:00 p.m.",
+     "Case Study: Reducing Defects — Grace Park"
+    ],
+    [
+     "Day 2 9:00 a.m.",
+     "Statistical Process Control — Michael Choi"
+    ],
+    [
+     "Day 2 1:00 p.m.",
+     "Writing 8D Reports — David Lee"
+    ],
+    [
+     "Day 2 3:30 p.m.",
+     "Final Test & Certificates"
+    ]
+   ],
+   "call": "Hi, my manager asked me to attend the quality management training next week. Can you tell me some details?",
+   "q": [
+    "Where will the training be held, and how much is the fee?",
+    "I heard that I have to bring my own lunch. Is that right?",
+    "Could you tell me about all the sessions on the second day?"
+   ],
+   "a": [
+    "The training will be held in Room 301 at the Training Center. The fee is 200 dollars, and that includes lunch and materials.",
+    "Actually, you don't need to bring your own lunch. Lunch is included in the 200-dollar fee, and so are the training materials.",
+    "Sure. There are three sessions on the second day. First, at 9 a.m., Michael Choi will teach Statistical Process Control. Then, at 1 p.m., David Lee will lead a session on writing 8D reports. Finally, at 3:30, there will be a final test, and you'll receive a certificate."
+   ],
+   "f": [
+    [
+     "301",
+     "training center",
+     "200"
+    ],
+    [
+     "#neg|don't need|do not need",
+     "lunch",
+     "included|provided"
+    ],
+    [
+     "@9:00",
+     "statistical|michael",
+     "@1:00",
+     "8d|david|report",
+     "@3:30",
+     "test|certificate"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "이직과 경력",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? Employees should change jobs several times during their careers to gain more experience. Give specific reasons and examples to support your opinion.",
+   "a": "I agree that employees should change jobs several times during their careers. First of all, they can learn new things and gain different kinds of experience. Every company has its own way of working, so people can broaden their horizons. Also, they have a better chance to get a higher salary. For example, my older brother has changed jobs three times. First, he worked at a hotel, and he learned how to deal with customers. After that, he worked for an online shopping mall, and he learned how to sell products on the Internet. Thanks to those experiences, he now leads the marketing team at a travel company. That's why I think changing jobs can be a great opportunity.",
+   "u": [
+    "5.1",
+    "5.13",
+    "5.3"
+   ],
+   "st": 2
+  }
+ },
+ {
+  "ph": [
+   11,
+   4
+  ],
+  "r": [
+   "Are you planning to *redecorate* your *home*?^ // *Visit* *Oakwood* Furniture this weekend / for our *biggest* sale of the *year*. // You'll find *comfortable* sofas,^ *modern* lamps,^ and *dining* tables_ / at *half* price. // Our *designers* can also help you / choose the *right* colors / for your *living* room. // *Delivery* is *free* within the city,^ / so *stop* by today!",
+   "*Hello*,^ / and *thank* you for calling / the *Brookfield* Public *Swimming* Pool. // We are *open* from *six* A.M. to *nine* P.M. / on *weekdays*. // Swimming *lessons* are available / for *children*,^ *teenagers*,^ and *adults*._ // For information about *prices*,^ / press *one*. // To *speak* with a staff member,^ / please stay on the *line*,^ / and someone will *answer* your call *shortly*."
+  ],
+  "p3": {
+   "ko": "선물",
+   "intro": "Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about buying gifts.",
+   "q": [
+    "When was the last time you bought a gift, and who was it for?",
+    "Do you usually buy gifts online or at a store? Why?",
+    "Which of the following do you think is the best gift for a friend? A gift card, clothes, or a book? Why?"
+   ],
+   "a": [
+    "The last time I bought a gift was two weeks ago. It was for my mother's birthday. I bought her a warm scarf, and she really liked it.",
+    "I usually buy gifts online, because it's cheaper and faster. I can also read reviews from other customers, so it's easier to choose a good one.",
+    "I think a gift card is the best gift for a friend, because people can buy what they really need. For example, last year my friend gave me a gift card for a coffee shop on my birthday. I used it almost every morning before work, so it was very useful. If it had been clothes, the size might have been wrong. That's why I think a gift card is the best choice."
+   ],
+   "u": [
+    [
+     "3.28",
+     "3.31"
+    ],
+    [
+     "3.34",
+     "3.25"
+    ],
+    [
+     "3.28",
+     "3.20",
+     "3.27"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "이력서 · 호텔",
+   "t": "Resume — Rachel Moore",
+   "m": "Position applied for: Hotel Event Manager",
+   "rows": [
+    [
+     "2021 – Present",
+     "Event Coordinator, Harbor View Hotel"
+    ],
+    [
+     "2018 – 2021",
+     "Front Desk Assistant, City Inn"
+    ],
+    [
+     "Education",
+     "Bachelor's degree in Hospitality Management, Lakeside University (2018)"
+    ],
+    [
+     "Languages",
+     "Fluent in Spanish and French"
+    ],
+    [
+     "Certificate",
+     "First Aid Certificate (2022)"
+    ],
+    [
+     "References",
+     "Available upon request"
+    ]
+   ],
+   "call": "Hi, this is Mark. I'm going to interview Rachel Moore in a few minutes, but I can't find her resume. Could you answer some questions about her?",
+   "q": [
+    "Where did she go to university, and what did she study?",
+    "We need someone who can speak a foreign language. She only speaks English, right?",
+    "Could you tell me about her work experience in detail?"
+   ],
+   "a": [
+    "She went to Lakeside University, and she studied hospitality management. She graduated in 2018 with a bachelor's degree.",
+    "Actually, that's not correct. According to her resume, she's fluent in both Spanish and French, so she can communicate well with foreign guests.",
+    "Sure. She has worked at two hotels. First, from 2018 to 2021, she worked as a front desk assistant at City Inn. After that, she moved to Harbor View Hotel, and she has been working there as an event coordinator since 2021. So she has a lot of experience in the hotel industry."
+   ],
+   "f": [
+    [
+     "lakeside",
+     "hospitality"
+    ],
+    [
+     "#neg",
+     "spanish",
+     "french"
+    ],
+    [
+     "2018",
+     "2021",
+     "front desk",
+     "city inn",
+     "event coordinator",
+     "harbor view"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "업무 생산성",
+   "ty": "choice",
+   "q": "Which of the following do you think has the greatest effect on employees' productivity? A comfortable office, flexible working hours, or a supportive manager? Give specific reasons or examples to support your opinion.",
+   "a": "I think flexible working hours have the greatest effect on employees' productivity. First of all, everyone has a different lifestyle. Some people focus better early in the morning, and others work better in the afternoon. So if employees can make their own schedules, they can work more efficiently. Also, they can avoid rush hour, so they feel less tired. For example, last year my company started a flexible schedule. I began coming to work at seven and leaving at four. Since the office was quiet in the morning, I could finish important reports without being disturbed. As a result, I made fewer mistakes, and I was much more satisfied with my job. That's why I think flexible working hours are the most important.",
+   "u": [
+    "5.17",
+    "5.16",
+    "5.37",
+    "5.38"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   2,
+   17
+  ],
+  "r": [
+   "In *local* news,^ / the *Hillsboro* City Council has *approved* plans / to build a new *library*,^ *sports* center,^ and *parking* garage_ *downtown*. // *Construction* will begin in *early* March / and should be *completed* within *two* years. // City officials say / the project will create *hundreds* of *jobs* / for *local* residents. // We'll bring you *more* details / after this *short* break.",
+   "Good *morning*,^ / and *welcome* aboard the *Blue* Harbor *boat* tour. // My name is *Kevin*,^ / and I'll be your *guide* today. // *During* our trip,^ / you'll see the *old* lighthouse,^ the *famous* stone bridge,^ and several *small* islands._ // Please remain *seated* / while the boat is *moving*. // If you have any *questions*,^ / feel *free* to ask me at *any* time."
+  ],
+  "p3": {
+   "ko": "식당",
+   "intro": "Imagine that a British marketing firm is doing research in your country. You have agreed to participate in a telephone interview about restaurants.",
+   "q": [
+    "How often do you eat at restaurants, and who do you usually go with?",
+    "What kind of food do you like to eat when you go to a restaurant? Why?",
+    "When you choose a restaurant for a special occasion, what is the most important factor to you? Why?"
+   ],
+   "a": [
+    "I eat at restaurants about twice a week. I usually go with my coworkers during lunch, and on weekends, I go with my family.",
+    "I like Korean barbecue the most, because it's delicious and it's great for sharing. I think eating together is more fun, so I often go there with my friends.",
+    "I think the atmosphere is the most important factor. On a special day, people want to relax and talk with each other, so the restaurant should be quiet and comfortable. For example, last month I took my parents to a small Italian restaurant for their anniversary. There was soft music, and the staff was very kind, so we had a wonderful time. That's why I think the atmosphere is the most important."
+   ],
+   "u": [
+    [
+     "3.30"
+    ],
+    [
+     "3.40",
+     "3.26"
+    ],
+    [
+     "3.23",
+     "3.42",
+     "3.22"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "영화제",
+   "t": "Bayside International Film Festival",
+   "m": "Saturday, October 12 · Bayside Arts Center · Day pass: $35 (students: $20)",
+   "rows": [
+    [
+     "10:00 a.m.",
+     "The Long Road Home (Canada) — Theater 1"
+    ],
+    [
+     "12:30 p.m.",
+     "Short Film Contest — Theater 2"
+    ],
+    [
+     "2:00 p.m.",
+     "Talk with Director Anna Reyes — Theater 1"
+    ],
+    [
+     "3:30 p.m.",
+     "Ocean Stories (documentary, Australia) — Theater 2"
+    ],
+    [
+     "5:30 p.m.",
+     "A Quiet Summer (Japan) — Theater 1"
+    ],
+    [
+     "7:30 p.m.",
+     "Awards Ceremony — Main Hall"
+    ]
+   ],
+   "call": "Hello, I'm interested in going to the film festival this Saturday. I have a few questions before I buy a ticket.",
+   "q": [
+    "Where will the festival be held, and what time does the first movie start?",
+    "I'm a university student. I heard that a day pass costs thirty-five dollars for everyone. Is that right?",
+    "I can only get there in the middle of the afternoon. Can you tell me about all the events that start after three o'clock?"
+   ],
+   "a": [
+    "The festival will be held at the Bayside Arts Center. The first movie, The Long Road Home, starts at 10 a.m. in Theater 1.",
+    "Actually, that's not quite right. The regular price is 35 dollars, but since you're a student, you can get a day pass for only 20 dollars.",
+    "Sure. There are three events after three o'clock. First, at 3:30, you can watch Ocean Stories, a documentary from Australia, in Theater 2. Next, at 5:30, there's a Japanese movie called A Quiet Summer in Theater 1. Finally, the awards ceremony will take place in the Main Hall at 7:30."
+   ],
+   "f": [
+    [
+     "bayside|arts center",
+     "@10:00"
+    ],
+    [
+     "#neg",
+     "20"
+    ],
+    [
+     "@3:30",
+     "ocean",
+     "@5:30",
+     "quiet summer|japan",
+     "@7:30",
+     "award"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "광고의 영향",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? Advertisements have a strong influence on what people buy. Give specific reasons or examples to support your opinion.",
+   "a": "I agree that advertisements have a strong influence on what people buy. First of all, people see a lot of ads every day on TV, on the subway, and on social media. So when they go shopping, they naturally choose a brand that they remember. Also, many companies use famous people in their ads, so customers feel that they can trust the product. From my experience, when I was looking for a new vacuum cleaner last year, I kept seeing an ad for the same brand on my smartphone. At first, I wasn't interested, but after a week, I ended up buying it. I didn't even compare it with other products. That's why I think advertisements strongly influence what people buy.",
+   "u": [
+    "5.42",
+    "5.31",
+    "5.30"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   8,
+   13
+  ],
+  "r": [
+   "Do you need a *break* / from your *busy* schedule?^ // Let *Skyline* Travel plan your *perfect* vacation! // We offer *special* packages / to *Europe*,^ *Asia*,^ and *South* America._ // *Book* your trip before the *end* of this month,^ / and you'll receive a *free* airport transfer. // *Call* our friendly travel experts today,^ / or *visit* one of our offices / in the *downtown* area.",
+   "Good *afternoon*, everyone. // *Before* we start today's meeting,^ / I have a *quick* announcement. // Our *new* computer system / will be *installed* this *Friday* evening. // Please *save* your files,^ *shut* down your computer,^ and *lock* your desk_ / *before* you leave. // The system will be *ready* / by *Monday* morning. // If you experience any *problems*,^ / contact the *technical* support team *immediately*."
+  ],
+  "p3": {
+   "ko": "공원",
+   "intro": "Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about parks.",
+   "q": [
+    "How often do you go to a park, and what do you usually do there?",
+    "Are there enough parks in your area? Why do you think so?",
+    "If a new park were built in your neighborhood, what facilities would you like it to have? Why?"
+   ],
+   "a": [
+    "I go to a park near my home about three times a week. I usually go running after work, or I take a walk with my family on weekends.",
+    "No, I don't think so. There's only one small park in my area, and it's always crowded on weekends. If we had more parks here, it would be more convenient.",
+    "I would like the new park to have a running track and a playground. First, many people exercise after work, so a safe running track would help them stay healthy. Second, families with young children need a place to play outside. For example, the park near my home has an old playground, and my kids get bored quickly. So we sometimes drive thirty minutes to a bigger park. That's why I'd like a new park with good facilities."
+   ],
+   "u": [
+    [
+     "3.1",
+     "3.30"
+    ],
+    [
+     "3.11",
+     "3.10"
+    ],
+    [
+     "3.8",
+     "3.10",
+     "3.23"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "하루 일정",
+   "t": "Daily Schedule — Laura Bennett, Regional Manager",
+   "m": "Wednesday, April 9 · Main Office",
+   "rows": [
+    [
+     "9:00 – 10:00 a.m.",
+     "Weekly Staff Meeting — Room 402"
+    ],
+    [
+     "10:30 a.m.",
+     "Conference Call with Chicago Office"
+    ],
+    [
+     "12:00 p.m.",
+     "Lunch with Mr. Gupta (Ace Motors) — Rosewood Grill"
+    ],
+    [
+     "1:30 p.m.",
+     "Interview: Marketing Assistant (moved to Thursday)"
+    ],
+    [
+     "3:00 – 4:00 p.m.",
+     "Budget Review with Accounting Team — Room 210"
+    ],
+    [
+     "5:00 p.m.",
+     "Leave for Airport (Flight DL 482 to Boston)"
+    ]
+   ],
+   "call": "Hi, this is Laura. I'm in a taxi on my way to the office, and I can't open my schedule on my phone. Can you help me?",
+   "q": [
+    "What time is the weekly staff meeting, and where will it be?",
+    "I have an interview at one thirty today, don't I?",
+    "What's on my schedule after two o'clock? Please give me all the details."
+   ],
+   "a": [
+    "The weekly staff meeting is from 9 to 10 a.m., and it will be in Room 402.",
+    "Actually, you don't. The interview for the marketing assistant position has been moved to Thursday, so you're free at that time today.",
+    "Sure. You have two things on your schedule after two o'clock. First, from 3 to 4 p.m., you'll review the budget with the accounting team in Room 210. After that, at 5 p.m., you need to leave for the airport, because you're taking Flight DL 482 to Boston."
+   ],
+   "f": [
+    [
+     "@9:00",
+     "402"
+    ],
+    [
+     "#neg",
+     "thursday",
+     "moved|changed|rescheduled|postponed|free"
+    ],
+    [
+     "@3:00",
+     "budget",
+     "210",
+     "@5:00",
+     "airport",
+     "boston|482"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "작은 회사의 장점",
+   "ty": "adv",
+   "q": "What are the advantages of working for a small company? Give specific reasons or examples to support your opinion.",
+   "a": "I think there are several advantages of working for a small company. First of all, employees can learn many different skills. In a small company, one person often has several roles, so they can get a lot of experience quickly. Also, it's easier to communicate with everyone, including the manager. When people have an idea, they can share it right away and get an immediate response. For example, a friend of mine works for a small design company with only ten people. She talks with clients, makes designs, and even helps with marketing. At first, it was difficult for her, but within a year, she became confident in all of those areas. As a result, she was promoted to team leader very early. That's why I think working for a small company has many advantages.",
+   "u": [
+    "5.1",
+    "5.25",
+    "5.28",
+    "5.36"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   10,
+   15
+  ],
+  "r": [
+   "Good *morning*, drivers. // *This* is your *traffic* update for *Tuesday*. // Because of an *accident* on Highway *{16|sixteen}*,^ / traffic is moving *slowly* / near the *airport*,^ the *stadium*,^ and the *city* center._ // If you're heading *downtown*,^ / we *recommend* using *public* transportation this morning. // *Repair* crews expect to clear the road / by *ten* o'clock. // *Drive* safely,^ / and we'll be *back* with another report / in *thirty* minutes.",
+   "*Introducing* the new *PowerFit* *smartwatch*! // This *lightweight* watch / tracks your *heart* rate,^ *sleep*,^ and *daily* steps._ // With a *battery* that lasts for *ten* days,^ / you'll *never* have to worry / about charging it *every* night. // It's available in *black*,^ *silver*,^ and *rose* gold._ // *Order* online this week,^ / and we'll include a *second* band for *free*."
+  ],
+  "p3": {
+   "ko": "외국어 배우기",
+   "intro": "Imagine that a British education company is doing research in your country. You have agreed to participate in a telephone interview about learning foreign languages.",
+   "q": [
+    "How long have you been studying English, and how do you usually study?",
+    "Would you like to learn another foreign language? Why or why not?",
+    "What do you think is the best way to learn a foreign language? Why?"
+   ],
+   "a": [
+    "I've been studying English for more than ten years. These days, I usually study with a mobile app for about an hour every evening.",
+    "Yes, I'd like to learn Spanish, because I enjoy traveling and trying new things. If I could speak Spanish, I could talk with local people when I visit Spain.",
+    "I think the best way to learn a foreign language is to speak it every day. Many people only study grammar and vocabulary, so they can't speak when they meet a foreigner. For example, last year I started practicing English conversation with an app every night. At first, I couldn't say anything, but after three months, I felt much more comfortable. That's why I think speaking every day is the best way."
+   ],
+   "u": [
+    [
+     "3.30",
+     "3.7"
+    ],
+    [
+     "3.24",
+     "3.41"
+    ],
+    [
+     "3.42",
+     "3.36"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "음식 주문서",
+   "t": "Sunny Kitchen Catering — Order Confirmation",
+   "m": "Customer: Greenfield Software · Friday, June 20, 11:30 a.m. · Deliver to: 3rd Floor Lounge",
+   "cols": [
+    "Item",
+    "Quantity",
+    "Price"
+   ],
+   "rows": [
+    [
+     "Sandwich platter",
+     "4",
+     "$160"
+    ],
+    [
+     "Garden salad (large)",
+     "3",
+     "$75"
+    ],
+    [
+     "Fruit tray",
+     "2",
+     "$60"
+    ],
+    [
+     "Iced tea (no sugar)",
+     "30",
+     "$45"
+    ],
+    [
+     "Delivery fee",
+     "—",
+     "Free"
+    ],
+    [
+     "Total",
+     "",
+     "$340"
+    ]
+   ],
+   "note": "Changes must be made by Wednesday, June 18.",
+   "call": "Hi, this is Paul from Greenfield Software. I ordered some food for our office party, and I'd like to check the details.",
+   "q": [
+    "What date is the order for, and where will the food be delivered?",
+    "I think I have to pay a delivery fee. Is that correct?",
+    "Could you tell me about all the food items that I ordered, not including the drinks?"
+   ],
+   "a": [
+    "Your order is for Friday, June 20th, at 11:30 a.m., and it will be delivered to the third-floor lounge.",
+    "Actually, no. Delivery is free for your order, so you only need to pay for the food and drinks. The total is 340 dollars.",
+    "Sure. You ordered three food items. First, there are four sandwich platters for 160 dollars. Second, you ordered three large garden salads for 75 dollars. And lastly, there are two fruit trays for 60 dollars. If you want to change anything, please let us know by Wednesday, June 18th."
+   ],
+   "f": [
+    [
+     "june 20|friday",
+     "3 floor|lounge"
+    ],
+    [
+     "#neg",
+     "free|no delivery fee"
+    ],
+    [
+     "sandwich",
+     "160",
+     "salad",
+     "75",
+     "fruit",
+     "60"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "학생 봉사활동",
+   "ty": "yesno",
+   "q": "Do you think high school students should be required to do volunteer work? Why or why not? Give specific reasons or examples to support your opinion.",
+   "a": "Yes, I think high school students should be required to do volunteer work. First of all, they can learn things that they can't learn from textbooks, such as responsibility and teamwork. Also, they can meet many different people and broaden their horizons. From my experience, when I was in high school, I volunteered at a nursing home once a month. At first, I didn't want to go, because I was busy studying. However, while I was helping the elderly people and listening to their stories, I learned how to communicate better with others. I still use those communication skills at work today. That's why I think volunteer work is a valuable experience for students.",
+   "u": [
+    "5.1",
+    "5.3",
+    "5.28",
+    "5.2"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   3,
+   12
+  ],
+  "r": [
+   "*Thank* you for calling *Westside* Medical Center. // If this is an *emergency*,^ / please *hang* up / and dial *nine* *one* *one*. // To make an *appointment*,^ / press *one*. // For *test* results,^ *billing*,^ or *medical* records,_ / press *two*. // Our office hours / are from *eight* thirty to *five* thirty,^ / *Monday* through *Friday*. // Please have your *patient* number ready / when you *speak* to our staff.",
+   "*Ladies* and *gentlemen*,^ / it's my *pleasure* / to *introduce* our next speaker,^ / *Professor* Diana *Wells*. // She has written more than *twenty* books / about *leadership*,^ *teamwork*,^ and *business* communication._ // *Tonight*,^ / she will *explain* / how *small* changes in the workplace / can make a *big* difference. // Please turn *off* your cell phones,^ / and let's give her a *warm* welcome."
+  ],
+  "p3": {
+   "ko": "옷 쇼핑",
+   "intro": "Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about shopping for clothes.",
+   "q": [
+    "When was the last time you bought clothes, and what did you buy?",
+    "Do you prefer to go shopping for clothes alone or with someone else? Why?",
+    "Which of the following is the most important to you when you buy clothes? The price, the design, or the brand? Why?"
+   ],
+   "a": [
+    "The last time I bought clothes was about a month ago. I bought a winter coat at a department store, because my old one was too small.",
+    "I prefer to go shopping for clothes alone, because I don't have to waste time waiting for others. I can also take my time and try on many different things.",
+    "I think the design is the most important, because clothes should look good on me. If I don't like the design, I won't wear them, even if they're cheap. For example, last year I bought a shirt only because it was on sale. However, the color didn't suit me, so I wore it just once. It was a waste of money. That's why I think the design is the most important."
+   ],
+   "u": [
+    [
+     "3.31",
+     "3.10"
+    ],
+    [
+     "3.43"
+    ],
+    [
+     "3.15",
+     "3.14",
+     "3.3"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "과학관 프로그램",
+   "t": "Franklin Science Museum — Weekend Programs",
+   "m": "Saturday, August 16 · Admission: Adults $15, Children under 12 free",
+   "rows": [
+    [
+     "10:00 a.m.",
+     "Dinosaur Tour — Hall A"
+    ],
+    [
+     "11:30 a.m.",
+     "Robot-Building Workshop (ages 8–14) — Lab 2 *"
+    ],
+    [
+     "1:00 p.m.",
+     "Planet Show — Star Theater"
+    ],
+    [
+     "2:30 p.m.",
+     "Ocean Life Talk, Dr. Helen Park — Hall C (canceled)"
+    ],
+    [
+     "4:00 p.m.",
+     "Robot-Building Workshop (ages 15+) — Lab 2 *"
+    ]
+   ],
+   "note": "* Sign-up required",
+   "call": "Hello, I'm planning to bring my family to the science museum this Saturday. Can I get some information?",
+   "q": [
+    "How much is the admission fee for adults, and what time does the first program start?",
+    "My daughter loves sea animals, so we'd like to go to the Ocean Life Talk at two thirty. That's still happening, right?",
+    "My sons are very interested in robots. Could you tell me about all the robot programs?"
+   ],
+   "a": [
+    "Admission is 15 dollars for adults, and children under 12 can get in for free. The first program is the Dinosaur Tour, and it starts at 10 a.m. in Hall A.",
+    "I'm sorry, but the Ocean Life Talk has been canceled. If she likes animals, how about the Dinosaur Tour at 10 a.m. instead?",
+    "Sure. There are two robot-building workshops, and both of them will be held in Lab 2. The first one is at 11:30 a.m., and it's for children aged 8 to 14. The second one is at 4 p.m., and it's for people aged 15 or older. You need to sign up in advance for both workshops."
+   ],
+   "f": [
+    [
+     "15",
+     "@10:00"
+    ],
+    [
+     "#neg",
+     "cancel"
+    ],
+    [
+     "@11:30",
+     "8|14",
+     "@4:00",
+     "15",
+     "lab 2",
+     "sign up|register|in advance|reserv"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "긴 휴가 · 짧은 휴가",
+   "ty": "prefer",
+   "q": "Some people prefer to take one long vacation each year. Others prefer to take several short vacations. Which do you prefer, and why? Give specific reasons or examples to support your opinion.",
+   "a": "I prefer to take several short vacations rather than one long vacation. First of all, I can relieve my stress more often. If I have to wait a whole year for a vacation, I get too tired, and I can't focus on my work. Also, it's easier to plan a short trip, because it doesn't cost much. For example, last year I took three short trips to the beach and the mountains with my family. Each trip was only two or three days, but I always came back to work with a lot of energy. As a result, I was more productive throughout the year. That's why I prefer several short vacations.",
+   "u": [
+    "3.1",
+    "5.37",
+    "5.10",
+    "5.3"
+   ],
+   "st": 4
+  }
+ },
+ {
+  "ph": [
+   6,
+   16
+  ],
+  "r": [
+   "*Welcome* to the *tenth* annual / *Greenville* *Business* Awards. // *Tonight*,^ / we're here to *celebrate* the *hard* work / of local *companies*,^ community *leaders*,^ and young *entrepreneurs*._ // *Dinner* will be served at *seven* o'clock,^ / followed by the *awards* ceremony. // *Before* we begin,^ / I'd like to *thank* our sponsors / for their *generous* support. // Please *enjoy* the music / while our servers bring your *drinks*.",
+   "If you love *fresh* bread,^ / come to *Rosie's* Bakery on *Maple* Street! // *Every* morning,^ / we bake *muffins*,^ *bagels*,^ and *chocolate* croissants_ / using *only* natural ingredients. // We also make *custom* cakes / for *birthdays*,^ *weddings*,^ and *company* parties._ // *Order* at least *three* days in advance,^ / and we'll *deliver* your cake / *right* to your door. // *Rosie's* Bakery,^ / where *every* bite is *special*!"
+  ],
+  "p3": {
+   "ko": "스포츠 관람",
+   "intro": "Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about watching sports.",
+   "q": [
+    "What sport do you like to watch, and how often do you watch it?",
+    "Do you prefer to watch sports at home or at a stadium? Why?",
+    "Do you think watching sports with other people is better than watching alone? Why or why not?"
+   ],
+   "a": [
+    "I like to watch baseball the most. During the season, I watch it on TV about three times a week after dinner.",
+    "I prefer to watch sports at a stadium, because the atmosphere is exciting. I can cheer with other fans and eat delicious food, so I don't get bored.",
+    "Yes, I think watching sports with other people is better, because it's more fun. When my team scores, I can celebrate with my friends, and we can talk about the game afterward. For example, during the last World Cup, I watched a match with my coworkers at a restaurant. We didn't know each other well before, but we became much closer that night. It was a great experience. That's why I think watching sports together is better."
+   ],
+   "u": [
+    [
+     "3.37",
+     "3.21"
+    ],
+    [
+     "3.39"
+    ],
+    [
+     "3.40",
+     "3.39",
+     "3.46"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "집 보기 일정",
+   "t": "Prime Realty — Apartment Viewing Schedule",
+   "m": "Client: Ms. Julia Chen · Friday, November 7 · Agent: Mark Davis",
+   "cols": [
+    "Time",
+    "Address",
+    "Details"
+   ],
+   "rows": [
+    [
+     "10:00 a.m.",
+     "22 Elm Street, Apt. 5B",
+     "1 bedroom, $900/month"
+    ],
+    [
+     "11:00 a.m.",
+     "148 Lake Avenue, Apt. 12A",
+     "2 bedrooms, $1,300/month, parking included"
+    ],
+    [
+     "1:30 p.m.",
+     "9 Park Road, Apt. 3C",
+     "2 bedrooms, $1,150/month, near subway"
+    ],
+    [
+     "3:00 p.m.",
+     "75 Hill Street, Apt. 7D",
+     "Studio, $750/month (no longer available)"
+    ]
+   ],
+   "call": "Hi, this is Julia Chen. I have an appointment to look at some apartments on Friday, but I deleted your email by mistake. Could you check a few things for me?",
+   "q": [
+    "What time is my first appointment, and what's the address?",
+    "I'm excited to see the studio on Hill Street at three o'clock. That's still on the schedule, right?",
+    "I'm actually looking for a place with two bedrooms. Can you give me all the details about the two-bedroom apartments?"
+   ],
+   "a": [
+    "Your first appointment is at 10 a.m. on Friday. The address is 22 Elm Street, Apartment 5B.",
+    "I'm sorry, but the studio on Hill Street is no longer available, so your last appointment will be at 1:30 p.m.",
+    "Sure. There are two apartments with two bedrooms. The first one is at 148 Lake Avenue. You'll see it at 11 a.m., and the rent is 1,300 dollars a month, including parking. The second one is at 9 Park Road. You'll see it at 1:30 p.m., and it's 1,150 dollars a month. It's also near the subway."
+   ],
+   "f": [
+    [
+     "@10:00",
+     "22",
+     "elm"
+    ],
+    [
+     "#neg",
+     "no longer|not available|unavailable|cancel"
+    ],
+    [
+     "lake",
+     "@11:00",
+     "1300",
+     "parking",
+     "park road",
+     "@1:30",
+     "1150",
+     "subway"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "SNS의 단점",
+   "ty": "dis",
+   "q": "What are the disadvantages of using social media? Give specific reasons or examples to support your opinion.",
+   "a": "I think there are some disadvantages of using social media. First of all, people waste too much time on it. They plan to use it for only five minutes, but they often end up spending an hour or more. So they can't focus on their studies or work. Also, there's a lot of inaccurate information, so it's not always reliable. For example, last year I read a post about a restaurant that was supposed to be the best in my city. I drove for an hour to get there, but the food was terrible, and I found out that the post was actually an advertisement. It was a waste of time and money. That's why I think social media has some serious disadvantages.",
+   "u": [
+    "5.6",
+    "5.23",
+    "5.5",
+    "5.24"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   7,
+   18
+  ],
+  "r": [
+   "Good *evening*, *ladies* and *gentlemen*. // *This* is your *captain* speaking. // We'll be *landing* in *Vancouver* / in approximately *twenty* minutes. // The *local* time is *six* fifteen P.M.,^ / and the *temperature* is *twelve* degrees / with *light* rain. // Please *return* to your seats,^ *fasten* your seat belts,^ and *store* your bags_ / *under* the seat in front of you. // *Thank* you for flying with *Northern* Airlines.",
+   "This *Saturday*,^ / the *Meadowbrook* *Garden* Center / is holding a *free* class for *beginners*. // Our *experts* will teach you / how to choose *seeds*,^ prepare the *soil*,^ and take *care* of your plants._ // The class will *begin* at *nine* thirty / and *last* for about *two* hours. // Because space is *limited*,^ / please *register* on our website by *Thursday*. // We look *forward* to *seeing* you there!"
+  ],
+  "p3": {
+   "ko": "뉴스",
+   "intro": "Imagine that a Canadian news organization is doing research in your country. You have agreed to participate in a telephone interview about how people get the news.",
+   "q": [
+    "How do you usually get the news, and how much time do you spend on it each day?",
+    "Are you interested in local news about your area? Why or why not?",
+    "What are the advantages of getting the news on a smartphone instead of from a newspaper?"
+   ],
+   "a": [
+    "I usually get the news on my smartphone. I spend about twenty minutes on it every morning before I go to work.",
+    "Yes, I am. Local news gives me useful information about traffic, events, and new stores in my area, so it's very helpful in my daily life.",
+    "There are some advantages. First, it's faster, because I can check the latest news anytime, anywhere. With a newspaper, I have to wait until the next morning. Second, it's free, so I can save money. For example, last winter, there was heavy snow early in the morning. I checked the news on my smartphone right away and took the subway instead of driving. It was really helpful. That's why I prefer getting the news on my smartphone."
+   ],
+   "u": [
+    [
+     "3.7",
+     "3.30"
+    ],
+    [
+     "3.5",
+     "3.36"
+    ],
+    [
+     "3.7",
+     "3.4",
+     "3.2"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "라디오 편성표",
+   "t": "WKLM Radio 98.5 — Saturday Programs",
+   "m": "Listener line: 555-0147",
+   "cols": [
+    "Time",
+    "Program",
+    "Host"
+   ],
+   "rows": [
+    [
+     "7:00 – 9:00 a.m.",
+     "Morning Coffee (music & weather)",
+     "Jenny Woods"
+    ],
+    [
+     "9:00 – 10:00 a.m.",
+     "Money Matters (financial advice)",
+     "Alan Pierce"
+    ],
+    [
+     "10:00 a.m. – 12:00 p.m.",
+     "Kitchen Talk (cooking tips)",
+     "Maria Santos"
+    ],
+    [
+     "12:00 – 1:00 p.m.",
+     "News at Noon",
+     "Paul Green"
+    ],
+    [
+     "1:00 – 3:00 p.m.",
+     "Sports Live",
+     "Dan Cole"
+    ],
+    [
+     "3:00 – 5:00 p.m.",
+     "Weekend Kitchen (healthy recipes)",
+     "Maria Santos"
+    ]
+   ],
+   "call": "Hi, I recently moved to this area, and I'd like to know more about your Saturday programs.",
+   "q": [
+    "What is the first program on Saturday, and who is the host?",
+    "I heard that Money Matters is a two-hour program. Is that right?",
+    "I love cooking. Could you tell me about all the cooking programs on Saturday?"
+   ],
+   "a": [
+    "The first program is Morning Coffee, and it starts at 7 a.m. The host is Jenny Woods, and you can enjoy music and check the weather.",
+    "Actually, that's not correct. Money Matters is only one hour long. It's on from 9 to 10 a.m.",
+    "Sure. There are two cooking programs on Saturday, and both of them are hosted by Maria Santos. The first one is Kitchen Talk, from 10 a.m. to 12 p.m., and you can get some cooking tips. The second one is Weekend Kitchen, from 3 to 5 p.m., and it's about healthy recipes."
+   ],
+   "f": [
+    [
+     "morning coffee",
+     "jenny|woods"
+    ],
+    [
+     "#neg",
+     "1 hour|an hour|@10:00"
+    ],
+    [
+     "kitchen talk",
+     "@10:00",
+     "weekend kitchen",
+     "@3:00",
+     "maria|santos",
+     "tips|recipe"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "좋은 동료의 자질",
+   "ty": "quality",
+   "q": "Which of the following is the most important quality of a good coworker? Honesty, a sense of humor, or responsibility? Give specific reasons or examples to support your opinion.",
+   "a": "I think responsibility is the most important quality of a good coworker. First of all, most projects are done by a team. If one person doesn't finish their part on time, everyone else has to work more. Also, people can trust a responsible coworker, so they can build good relationships and work more efficiently. For example, when I was preparing a presentation for an important client, one of my coworkers was in charge of the data. He checked every number twice and sent me the file one day before the deadline. Thanks to him, we had enough time to practice, and the presentation went very well. That's why I think responsibility is the most important quality of a good coworker.",
+   "u": [
+    "5.29",
+    "5.37",
+    "5.28"
+   ],
+   "st": 1
+  }
+ },
+ {
+  "ph": [
+   1,
+   14
+  ],
+  "r": [
+   "*Mark* your calendars! // On *Saturday*, May *fifth*,^ / *Tech* Planet is opening its *newest* store / in the *Riverside* *Shopping* Center. // The first *one* hundred customers / will receive a *free* phone case. // You can also *save* up to *thirty* percent / on *laptops*,^ *cameras*,^ and *wireless* headphones._ // Our *staff* will be there / to *answer* all of your *questions*. // *Don't* miss this *exciting* event!",
+   "*Attention*, residents. // The *elevators* in *Building* B / will be *out* of service on *Wednesday* / from *ten* A.M. to *two* P.M. // *Workers* will be checking / the *motors*,^ *cables*,^ and *emergency* lights._ // *During* this time,^ / please use the *stairs* / near the *main* entrance. // If you need *assistance*,^ / contact the *management* office / on the *first* floor. // *Thank* you for your *patience*."
+  ],
+  "p3": {
+   "ko": "가전제품",
+   "intro": "Imagine that a British electronics company is doing research in your country. You have agreed to participate in a telephone interview about home appliances.",
+   "q": [
+    "What was the last home appliance you bought, and where did you buy it?",
+    "Do you read customer reviews before you buy a home appliance? Why or why not?",
+    "Which home appliance is the most useful to you, and why?"
+   ],
+   "a": [
+    "The last home appliance I bought was an air purifier. I bought it online about three months ago, because it was twenty percent cheaper.",
+    "Yes, I always read customer reviews, because home appliances are expensive and I don't want to waste my money. Good reviews help me trust the product.",
+    "The washing machine is the most useful appliance to me, because it saves a lot of time. I work full-time, so I don't have much time to do housework. For example, last month my washing machine broke, and I had to go to a laundromat twice a week. It took more than an hour each time, and it was very inconvenient. After it was fixed, I could relax in the evenings again. That's why the washing machine is the most useful to me."
+   ],
+   "u": [
+    [
+     "3.2"
+    ],
+    [
+     "3.14",
+     "3.25"
+    ],
+    [
+     "3.4",
+     "3.17",
+     "3.35"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "자선 달리기",
+   "t": "Riverside Charity Run",
+   "m": "Sunday, September 14 · Riverside Park · Registration: $25 (T-shirt included)",
+   "rows": [
+    [
+     "7:00 a.m.",
+     "Check-in & T-shirt Pickup — Park Entrance"
+    ],
+    [
+     "8:00 a.m.",
+     "10-km Run"
+    ],
+    [
+     "8:30 a.m.",
+     "5-km Run"
+    ],
+    [
+     "9:00 a.m.",
+     "2-km Family Walk (free for children under 10)"
+    ],
+    [
+     "11:00 a.m.",
+     "Awards Ceremony — Main Stage"
+    ]
+   ],
+   "note": "Registration deadline: August 31",
+   "call": "Hi, I saw an ad for your charity run, and I'm thinking about joining with my family. Can I ask you some questions?",
+   "q": [
+    "When and where will the event take place?",
+    "I heard that I have to buy the event T-shirt separately. Is that right?",
+    "Can you tell me about all the running and walking events?"
+   ],
+   "a": [
+    "The charity run will take place on Sunday, September 14th, at Riverside Park. Check-in starts at 7 a.m. at the park entrance.",
+    "Actually, no. The T-shirt is included in the registration fee, which is 25 dollars. You can pick it up when you check in.",
+    "Sure. There are three events. First, the 10-kilometer run starts at 8 a.m. Next, the 5-kilometer run starts at 8:30. Lastly, there's a 2-kilometer family walk at 9 a.m., and it's free for children under 10. I think the family walk would be perfect for you."
+   ],
+   "f": [
+    [
+     "september 14|sunday",
+     "riverside"
+    ],
+    [
+     "#neg",
+     "included|include|free",
+     "25|registration|fee"
+    ],
+    [
+     "10 kilometer|10 k",
+     "@8:00",
+     "5 kilometer|5 k",
+     "@8:30",
+     "walk",
+     "@9:00"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "실수에서 배우기",
+   "ty": "agree",
+   "q": "Do you agree or disagree with the following statement? It is better to learn from your own mistakes than from other people's advice. Give specific reasons or examples to support your opinion.",
+   "a": "I agree that it's better to learn from your own mistakes. First of all, people remember their mistakes for a long time, because they had to deal with the results themselves. Advice is easy to forget. Also, when people solve a problem on their own, they become more confident. From my experience, when I started my first job, my manager told me to always double-check my emails. I didn't take it seriously, and one day, I sent an important file to the wrong client. It was really embarrassing, and I had to apologize several times. Since that day, I've checked every email twice before sending it. That's why I think our own mistakes are the best teachers.",
+   "u": [
+    "5.35",
+    "5.1"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   5,
+   19
+  ],
+  "r": [
+   "*Hello*,^ / and *welcome* back to *Career* Talk,^ / the podcast that helps you *grow* at work. // In *today's* episode,^ / we'll discuss how to prepare for an *interview*,^ write a *strong* resume,^ and answer *difficult* questions._ // *Later*,^ / I'll speak with *Sandra* *Lopez*,^ / who has hired more than *three* hundred employees. // If you *enjoy* our show,^ / please leave a *review* / and *share* it with your friends.",
+   "*Attention*, visitors. // The *Lakewood* *Zoo* will *close* / in *thirty* minutes. // Please make your way / to the *north* exit,^ the *south* exit,^ or the *gift* shop._ // Our baby *elephants*,^ *penguins*,^ and *sea* lions_ / will be *back* to greet you / tomorrow morning at *nine*. // *Don't* forget to *return* your strollers / *before* you leave. // *Thank* you for visiting,^ / and please travel home *safely*."
+  ],
+  "p3": {
+   "ko": "친구 만나기",
+   "intro": "Imagine that a US research company is doing research in your country. You have agreed to participate in a telephone interview about spending time with friends.",
+   "q": [
+    "How often do you meet your friends, and where do you usually meet them?",
+    "Do you prefer to meet your friends during the day or in the evening? Why?",
+    "Do you think it is easy to make new friends as an adult? Why or why not?"
+   ],
+   "a": [
+    "I meet my friends about once or twice a month. We usually meet at a restaurant near the subway station, because it's convenient for everyone.",
+    "I prefer to meet my friends in the evening. I work full-time, so I'm busy during the day. In the evening, I feel more relaxed, and we can have dinner together.",
+    "No, I don't think it's easy to make new friends as an adult. First, most adults are busy with work and family, so they don't have much time. Second, we usually meet the same people every day. For example, after I graduated from university, I only met people from work for several years. Then I joined a running club last year, and I finally made some new friends there. So I think adults need to make an effort to meet new people."
+   ],
+   "u": [
+    [
+     "3.35"
+    ],
+    [
+     "3.42",
+     "3.17"
+    ],
+    [
+     "3.41",
+     "3.17",
+     "5.2"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "이력서 · 개발자",
+   "t": "Resume — Kevin Tran",
+   "m": "Position applied for: Senior Software Engineer · Available from March 1",
+   "rows": [
+    [
+     "2020 – Present",
+     "Software Engineer, Nextway Systems"
+    ],
+    [
+     "2016 – 2020",
+     "Web Developer, Pixel Works"
+    ],
+    [
+     "2022",
+     "Master's degree in Data Science, Northgate University"
+    ],
+    [
+     "2016",
+     "Bachelor's degree in Computer Engineering, Easton University"
+    ],
+    [
+     "2023",
+     "Project Management Certificate"
+    ],
+    [
+     "Languages",
+     "English, Vietnamese"
+    ]
+   ],
+   "call": "Hi, this is Olivia from the hiring team. I'm about to interview Kevin Tran, but I left his resume on my desk. Could you help me?",
+   "q": [
+    "What position is he applying for, and when can he start working?",
+    "I don't think he has ever worked as a web developer. Is that right?",
+    "Can you tell me about his education and certificates in detail?"
+   ],
+   "a": [
+    "He's applying for the senior software engineer position, and he can start working on March 1st.",
+    "Actually, he has. He worked as a web developer at Pixel Works from 2016 to 2020, so he has about four years of experience.",
+    "Sure. First, he received a bachelor's degree in computer engineering from Easton University in 2016. Then, in 2022, he got a master's degree in data science from Northgate University. He also has a project management certificate, which he received in 2023."
+   ],
+   "f": [
+    [
+     "software engineer|senior",
+     "march 1"
+    ],
+    [
+     "#neg|he has|he did|he worked",
+     "pixel",
+     "2016|2020|4 years"
+    ],
+    [
+     "bachelor",
+     "2016",
+     "easton|computer engineering",
+     "master",
+     "2022",
+     "northgate|data science",
+     "certificate",
+     "2023"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "기술과 생활",
+   "ty": "yesno",
+   "q": "Do you think technology has made people's lives better? Why or why not? Give specific reasons or examples to support your opinion.",
+   "a": "Yes, I think technology has made people's lives better. First of all, it's much faster and more convenient to do everyday things. People can shop, pay bills, and book tickets on their smartphones anytime, anywhere. Also, we can easily keep in touch with people who live far away. For example, my cousin moved to Australia three years ago. In the past, we would have talked on the phone only a few times a year, because it was so expensive. But now, we have a video call every weekend, and my grandparents can see her children growing up. Even though we live in different countries, we still feel very close. For these reasons, I think technology has improved our lives a lot.",
+   "u": [
+    "5.22",
+    "5.21",
+    "3.7"
+   ],
+   "st": 0
+  }
+ },
+ {
+  "ph": [
+   9,
+   20
+  ],
+  "r": [
+   "*Thank* you all for attending / this year's *Future* *Energy* Conference. // *Before* you leave,^ / please complete the *short* survey on your table. // Your *comments* will help us improve / our *speakers*,^ *workshops*,^ and *networking* events._ // You can *download* today's presentations / from our *website* starting *tomorrow*. // *Shuttle* buses to the *airport* / will depart from the *east* gate / every *fifteen* minutes. // We *hope* to see you *again* next year!",
+   "Would you like to *speak* a new language / with *confidence*?^ // At the *Global* *Language* Institute,^ / you can learn *Spanish*,^ *Chinese*,^ or *French*_ / in *small* classes. // Our *experienced* teachers / focus on *real* conversations,^ / not *just* grammar. // *Classes* are offered in the *morning*,^ in the *afternoon*,^ and on *weekends*._ // Sign up by September *first*,^ / and your *first* lesson / will be *completely* free!"
+  ],
+  "p3": {
+   "ko": "날씨와 계절",
+   "intro": "Imagine that a Canadian research company is doing research in your country. You have agreed to participate in a telephone interview about weather and seasons.",
+   "q": [
+    "What is your favorite season, and what do you like to do during that season?",
+    "Do you check the weather forecast every day? Why or why not?",
+    "When the weather is bad, what do you like to do at home? Why?"
+   ],
+   "a": [
+    "My favorite season is fall, because the weather is cool and clear. I like to go hiking with my family and take pictures of the colorful leaves.",
+    "Yes, I check it every morning on my smartphone. I drive to work, so I need to know if it's going to rain or snow. It's part of my daily life.",
+    "When the weather is bad, I like to cook and watch movies with my family. It's warm and comfortable at home, and I don't have to waste time going out. For example, last weekend it rained all day, so we made pizza together and watched an old comedy. We laughed a lot, and I could forget my worries about work. That's why I enjoy staying home on rainy days."
+   ],
+   "u": [
+    [
+     "3.37",
+     "3.22"
+    ],
+    [
+     "3.29",
+     "3.7"
+    ],
+    [
+     "3.44",
+     "3.38",
+     "3.45"
+    ]
+   ]
+  },
+  "p4": {
+   "ko": "신입사원 교육",
+   "t": "New Employee Orientation",
+   "m": "Monday, February 3 · Headquarters, 2nd Floor · Coordinator: Rita Collins",
+   "rows": [
+    [
+     "9:00 a.m.",
+     "Welcome Speech — CEO Thomas Reed, Auditorium"
+    ],
+    [
+     "9:30 a.m.",
+     "Company Policies & Benefits — Rita Collins, Room 201"
+    ],
+    [
+     "11:00 a.m.",
+     "Office Tour"
+    ],
+    [
+     "12:00 p.m.",
+     "Lunch with Team Leaders — Cafeteria"
+    ],
+    [
+     "1:30 p.m.",
+     "Computer & Security Training — Room 205"
+    ],
+    [
+     "3:00 p.m.",
+     "Customer Service Training — Room 201"
+    ],
+    [
+     "4:30 p.m.",
+     "Q&A Session (ID cards will be given out)"
+    ]
+   ],
+   "call": "Hi, I'm starting work at your company next Monday, and I have a few questions about the orientation.",
+   "q": [
+    "What time does the orientation begin, and who will give the first speech?",
+    "I was told that I would get my ID card in the morning. Is that right?",
+    "Can you tell me about all the training sessions in the afternoon?"
+   ],
+   "a": [
+    "The orientation begins at 9 a.m., and our CEO, Thomas Reed, will give the welcome speech in the auditorium.",
+    "Actually, that's not correct. ID cards will be given out during the question and answer session at 4:30 p.m., so you'll get yours at the end of the day.",
+    "Sure. There are two training sessions in the afternoon. First, at 1:30 p.m., you'll have computer and security training in Room 205. After that, at 3 p.m., there will be customer service training in Room 201. Both rooms are on the second floor, so they're easy to find."
+   ],
+   "f": [
+    [
+     "@9:00",
+     "thomas|reed|ceo"
+    ],
+    [
+     "#neg",
+     "@4:30"
+    ],
+    [
+     "@1:30",
+     "computer|security",
+     "205",
+     "@3:00",
+     "customer",
+     "201"
+    ]
+   ]
+  },
+  "p5": {
+   "ko": "회사의 투자",
+   "ty": "choice",
+   "q": "If your company had extra money, which of the following should it spend the money on? Employee training, new equipment, or advertising? Give specific reasons or examples to support your opinion.",
+   "a": "I think the company should spend the extra money on employee training. First of all, employees can learn new skills and work more efficiently, so the company can improve the quality of its products. Also, when a company invests in its people, they feel valued and want to stay longer. From my experience, when I joined my team, I didn't know how to analyze data well. My company sent me to a three-day training course. After that, I could find the cause of problems much faster, and I even taught my coworkers what I had learned. In the end, the whole team benefited from one person's training. That's why I think employee training is the best investment.",
+   "u": [
+    "5.1",
+    "5.14",
+    "5.37",
+    "5.19"
+   ],
+   "st": 1
+  }
+ }
+]

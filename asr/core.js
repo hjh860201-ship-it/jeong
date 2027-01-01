@@ -1,3 +1,4 @@
+import {vad} from './vad.js';
 // Whisper (base.en, int8) in plain JS on top of onnxruntime-web. No network, no server.
 const SR=16000,NFFT=400,HOP=160,NMEL=80;
 const SOT=50257,EOT=50256,NOTS=50362,PREV=50360;
@@ -27,14 +28,6 @@ export function mel(pcm,tail){
     for(let i=0;i<NFFT;i++)buf[i]=at(s+i)*HANN[i];fft(buf,0,1,NFFT,re,im,0);for(let k=0;k<=NFFT/2;k++)P[k]=re[k]*re[k]+im[k]*im[k];
     for(let m=0;m<NMEL;m++){const[b,w]=FILT[m];let v=0;for(let j=0;j<w.length;j++)v+=w[j]*P[b+j];v=Math.log10(Math.max(v,1e-10));out[m*T+t]=v;if(v>mx)mx=v}}
   const lo=mx-8;for(let i=0;i<out.length;i++)out[i]=(Math.max(out[i],lo)+4)/4;return{data:out,T};
-}
-/* ---------- speech activity: where the voice is, where it stops ---------- */
-export function vad(pcm){
-  const H=320,n=Math.floor(pcm.length/H),db=new Float32Array(n);for(let i=0;i<n;i++){let s=0;for(let j=i*H;j<(i+1)*H;j++)s+=pcm[j]*pcm[j];db[i]=10*Math.log10(s/H+1e-10)}
-  const so=Float32Array.from(db).sort(),q=p=>so[Math.min(n-1,Math.floor(p*n))]??-100,noise=q(.1),peak=q(.95),th=Math.max(-62,Math.min(noise+Math.max(8,(peak-noise)*.3),peak-10));
-  const seg=[];let s=-1,last=-1;const gap=15;for(let i=0;i<n;i++){if(db[i]>th){if(s<0)s=i;last=i}else if(s>=0&&i-last>gap){seg.push([s,last+1]);s=-1}}if(s>=0)seg.push([s,last+1]);
-  const v=seg.map(([a,b])=>[a*.02,b*.02]).filter(([a,b])=>b-a>=.12&&!(b<.3&&b-a<.22));
-  return{seg:peak<-58?[]:v,db,th,noise,peak};
 }
 /* ---------- repeated-sentence guard (short clips can make the model echo itself) ---------- */
 const nw=s=>s.toLowerCase().replace(/[^a-z0-9' ]/g,' ').split(/\s+/).filter(Boolean);

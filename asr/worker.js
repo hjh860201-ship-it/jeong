@@ -1,5 +1,5 @@
 // speech-to-text worker: downloads the model once, keeps it in Cache Storage, then works offline
-import {Whisper,vad} from './core.js';
+import {Whisper} from './core.js';
 const CN='asr-model-1';let W=null,loading=null;
 const post=(m,t)=>self.postMessage(m,t||[]);
 async function part(base,f,onb){

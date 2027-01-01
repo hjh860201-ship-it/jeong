@@ -1,0 +1,80 @@
+{
+ "id": "./",
+ "name": "토익스피킹 모의고사",
+ "short_name": "토스 연습",
+ "description": "모의고사 20회와 파트별 연습, 녹음과 예상 점수",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ecf1ee",
+ "theme_color": "#ecf1ee",
+ "icons": [
+  {
+   "src": "icons/192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/m512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Part 3만 (질문에 답하기)",
+   "short_name": "Part 3만",
+   "url": "./#/p/3",
+   "icons": [
+    {
+     "src": "icons/p3.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Part 5만 (의견 말하기)",
+   "short_name": "Part 5만",
+   "url": "./#/p/5",
+   "icons": [
+    {
+     "src": "icons/p5.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Part 2만 (사진 묘사)",
+   "short_name": "Part 2만",
+   "url": "./#/p/2",
+   "icons": [
+    {
+     "src": "icons/p2.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Part 4만 (표 보고 답하기)",
+   "short_name": "Part 4만",
+   "url": "./#/p/4",
+   "icons": [
+    {
+     "src": "icons/p4.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
