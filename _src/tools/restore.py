@@ -16,6 +16,8 @@ for h,i in my.pop('hash').items():c=my['au'][i];put(b,[i,*c[1:]],h);n+=1
 my.pop('au');open(B+'src/my.js','w').write('module.exports='+json.dumps(my,ensure_ascii=False,indent=1))
 open(B+'build/key.txt','w').write(key)
 shutil.copytree(repo+'asr',B+'web/asr',dirs_exist_ok=True);os.makedirs(B+'web/photos',exist_ok=True)
-for f in os.listdir(repo+'photos'):
+# older versions of a photo stay in the repository under other names: take only the ones the site uses now
+use=set(re.findall(r'photos/([\w.]+\.webp)',open(repo+'sw.js').read()))
+for f in use:
     a=f.split('.');shutil.copy(repo+'photos/'+f,B+'web/photos/'+a[0]+'.webp')
 print('clips',n)
